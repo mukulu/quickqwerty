@@ -90,10 +90,10 @@ var Util = function() {
             showMilliseconds = true
         }
 
-        seconds = Math.floor(milliseconds / 1000)
-        minutes = Math.floor(seconds / 60)
-        hours = Math.floor(minutes / 60)
-        days = Math.floor(hours / 24)
+        var seconds = Math.floor(milliseconds / 1000)
+        var minutes = Math.floor(seconds / 60)
+        var hours = Math.floor(minutes / 60)
+        var days = Math.floor(hours / 24)
 
 
         milliseconds %= 1000

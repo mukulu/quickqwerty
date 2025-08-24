@@ -100,14 +100,27 @@ var Tutor = function() {
             // been correctly typed by the user in percent
             progressPercent: null,
 
+            // Element to display how many characters
+            // the current lessons contains
+            subunitTextLength: null,
+
             // Element to display the subunit restart link
             restartLink: null,
 
             // Element to display the typing speed
             speed: null,
 
+            // Element to display the typing speed results
+            speedResults: null,
+
+            // Element to display the typing time spent
+            timeSpent: null,
+
             // Element to display the errors made by the user in percent
             error: null,
+
+            // Element to display the errors results made by the user
+            errorResults: null,
 
             // Element to display a smiley to reflect the user's
             // performance
@@ -233,7 +246,7 @@ var Tutor = function() {
         // Initialize the user interface
         showPracticePanelWrapper()
         updateUnitFromURL()
-        hideGuide()
+        showGuide()
 
         // Event handlers
         window.onhashchange = processURLChange
@@ -270,7 +283,7 @@ var Tutor = function() {
     // Reset the user settings in my.settings to default values.
     function resetSettings()
     {
-        my.settings.unit = my.UNIT.MAIN
+        my.settings.unit = my.UNIT.ALTERNATE
     }
 
 
@@ -335,7 +348,7 @@ var Tutor = function() {
 
         // Create new unit links
         for (var i = 0; i < Units.main.length; i++) {
-            var label = 'Unit ' + (i + 1)
+            var label = 'Unit ' + (i + 1) + ': '+unit(i + 1).title
             var selected = (i + 1 == my.current.unitNo)
             var href = unitHref(i + 1)
 
@@ -528,7 +541,7 @@ var Tutor = function() {
     function hideGuide()
     {
         guide.style.display = 'none'
-        Util.setChildren(guideLink, 'Guide')
+        Util.setChildren(guideLink, 'Show Guide')
         return false
     }
 
@@ -644,6 +657,7 @@ var Tutor = function() {
         my.html.progress.title =
                 'This lesson contains ' + my.current.subunitText.length +
                 ' characters.'
+         Util.setChildren(my.html.subunitTextLength, 'Lesson has '+my.current.subunitText.length+' chars.')
     }
 
 
@@ -672,8 +686,8 @@ var Tutor = function() {
                           my.settings.unit == my.UNIT.ALTERNATE,
                           '#', toggleUnit)
 
-        alternateUnitLinks.appendChild(mainUnitElement)
         alternateUnitLinks.appendChild(alternateUnitElement)
+        alternateUnitLinks.appendChild(mainUnitElement)
         alternateUnitLinks.style.visibility = 'visible'
     }
 
@@ -775,7 +789,8 @@ var Tutor = function() {
 
             var subunitDiv = boxedLink(label, selected, href)
             subunitDiv.id = 'subunit' + (i + 1)
-            subunitDiv.style.width = (95 / numberOfSubunits) + '%'
+            // Dont control width if subunits are 6 or more
+            if(numberOfSubunits < 6) subunitDiv.style.width = (95 / numberOfSubunits) + '%'
 
             linksDiv.insertBefore(subunitDiv, linksDiv.firstChild)
         }
@@ -789,7 +804,8 @@ var Tutor = function() {
         var unitNo = 'Unit ' + my.current.unitNo +
                      '.' + my.current.subunitNo
         var space = '\u00a0\u00a0'
-        var title = '[' + my.current.unit.title + ']'
+        var title = '[' + my.current.unit.title +']'
+        //subunit title i.e my.current.subunitTitles[my.current.subunitNo-1]
 
         Util.setChildren(my.html.unitTitle, unitNo, space, title)
     }
@@ -892,6 +908,7 @@ var Tutor = function() {
         displayTargetText()
         updateProgress()
         updateSpeed()
+        updateTimeSpent()
         updateError()
         updateSmiley()
 
@@ -1082,6 +1099,7 @@ var Tutor = function() {
     // Update the typing speed.
     function updateSpeed()
     {
+        var inputText = my.html.input.value
         // WPM and CPM does not need to be calculated on error
         if (my.current.state == my.STATE.ERROR) {
             return
@@ -1096,16 +1114,43 @@ var Tutor = function() {
 
         // Calculate WPM and CPM
         var wpm
+
         if (timeElapsed == 0) {
             wpm = goodChars == 0 ? 0 : '\u221e'
         } else {
             wpm = Math.round(60000 * goodChars / 5 / timeElapsed)
+
             my.current.wpm = wpm
             my.current.cpm = Math.round(60000 * goodChars / timeElapsed)
         }
 
         // Display WPM
         Util.setChildren(my.html.speed, wpm + ' wpm')
+    }
+
+    // Update timeSpent.
+    function updateTimeSpent()
+    {
+        // Determine the time elapsed since the user began typing
+        my.current.timeElapsed = new Date().getTime() - my.current.startTime
+
+        // Calculate TimeSpent
+        var timeSpent = 0 + ' s'
+        // Re-compute timeSpent when typing has begun
+        if( (my.current.state == my.STATE.RUNNING
+             || my.current.state == my.STATE.ERROR
+             || my.current.state == my.STATE.COMPLETED
+            )&& my.html.input.value.length > 0
+          ) {
+          timeSpent = new Date().getTime() - my.current.startTime
+          if(new Date(timeSpent).getMinutes()>0) {
+            timeSpent = new Date(timeSpent).getMinutes() + 'm ' + new Date(timeSpent).getSeconds() + ' s'
+          }else {
+            timeSpent = new Date(timeSpent).getSeconds() + ' s'
+          }
+        }
+        // Display TimeSpent
+        Util.setChildren(my.html.timeSpent, timeSpent)
     }
 
     // Update the error rate.
@@ -1155,6 +1200,8 @@ var Tutor = function() {
     {
         my.html.speed.title = ''
         my.html.error.title = ''
+        Util.setChildren(my.html.speedResults, '')
+        Util.setChildren(my.html.errorResults, '')
     }
 
     // Set the tooltips in the result pane.
@@ -1172,7 +1219,6 @@ var Tutor = function() {
                 my.current.wpm + ' words per minute, or\n' +
                 my.current.cpm + ' characters per minute.'
 
-
         // Error rate tooltip
         var errorRateTooltip
         var accuracyTooltip
@@ -1188,7 +1234,7 @@ var Tutor = function() {
 
         var errorNoun = my.current.errors == 1 ? 'error' : 'errors'
 
-        var title =
+        my.html.error.title =
                 'You have typed ' + textLength + ' ' + charNoun +
                 '.\n' +
                 'You have made ' + my.current.errors + ' ' +
@@ -1196,7 +1242,16 @@ var Tutor = function() {
                 'Your error rate is ' + errorRateTooltip + '%.\n' +
                 'Your accuracy is ' + accuracyTooltip + '%.\n'
 
-        my.html.error.title = title
+        var speedResults = 'You typed in '+Util.prettyTime(my.current.timeElapsed)+
+                           '. Your speed is '+my.current.wpm+'WPM or '+
+                           my.current.cpm+'CPM.'+
+                           ' Your accuracy is '+accuracyTooltip+'%.'
+        var errorResults = 'You made '+my.current.errors+' errors. Error rate is '+
+                            errorRateTooltip + '%.'
+        //my.html.speedResults=speedResults
+        //my.html.errorResults=errorResults
+        Util.setChildren(my.html.speedResults, speedResults)
+        Util.setChildren(my.html.errorResults, errorResults)
     }
 
 

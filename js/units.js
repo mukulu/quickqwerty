@@ -32,7 +32,8 @@ var Units = {
         {
             'title': 'asdf jkl;',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/home-keys-position.svg.png"/>' +
+                     '<p>' +
                      'All the eight fingers except the thumbs should ' +
                      'be placed on the home row. This is done by ' +
                      'placing the left forefinger on F and the right ' +
@@ -40,6 +41,7 @@ var Units = {
                      'the keys beside them in a natural manner. So, the ' +
                      'left little finger would be on A and the right ' +
                      'little finger would be on the ; (semicolon) key. ' +
+                     'Use the right little finger to remove an error with ← key. ' +
                      '</p><p>' +
                      'To type any key, press the key with the finger over ' +
                      'it. Use one of the thumbs to press the space bar. ' +
@@ -47,9 +49,13 @@ var Units = {
                      'look at the keyboard.' +
                      '</p><p>' +
                      'Proceed to the next lesson only when you can type ' +
-                     'with 0% errors. Accuracy is more important than  ' +
-                     'speed for a beginner.' +
-                     '</p>',
+                     'with 2% or less errors and atleast 20 words/minute (WPM)'+
+                     '. Accuracy is more important than speed for a beginner.' +
+                     '</p>'+
+                     '<p>Note:</p>'+
+                     '<p>With one hour practice every day, you can master typing'+
+                     ' in two weeks(up to Unit 15)! One more week for mastering '+
+                     'numbers(up to Unit 21). The rest is for full keyboard mastery.</p>',
 
             'subunits': {
                 // Unit 1 - Grip
@@ -93,7 +99,8 @@ var Units = {
         {
             'title': 'ru',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type R and the right one ' +
                      'to type U. After striking the R or U keys, return ' +
                      'the forefingers back to the original position on ' +
@@ -146,7 +153,8 @@ var Units = {
         {
             'title': 'vm',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type V and the right one ' +
                      'to type M.' +
                      '</p>',
@@ -198,7 +206,8 @@ var Units = {
         {
             'title': 'ei',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/middlefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left middle finger to type E and the right ' +
                      'one to type I.' +
                      '</p>',
@@ -255,7 +264,8 @@ var Units = {
         {
             'title': 'c,',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/middlefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left middle finger to type C and the right ' +
                      'one to type , (comma).' +
                      '</p>',
@@ -308,7 +318,8 @@ var Units = {
         {
             'title': 'gh',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type G and the right one ' +
                      'to type H. After striking the G or H keys, return ' +
                      'the forefingers back to the original position on ' +
@@ -364,7 +375,8 @@ var Units = {
         {
             'title': 'ty',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type T and the right one ' +
                      'to type Y.' +
                      '</p>',
@@ -422,7 +434,8 @@ var Units = {
         {
             'title': 'bn',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type B and the right one ' +
                      'to type N.' +
                      '</p>',
@@ -474,7 +487,8 @@ var Units = {
         {
             'title': 'wo',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/ringfingers.jpg"/>' +
+                     '<p>' +
                      'Use the left ring finger to type W and the right one ' +
                      'to type O.' +
                      '</p>',
@@ -529,7 +543,8 @@ var Units = {
         {
             'title': 'x.',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/ringfingers.jpg"/>' +
+                     '<p>' +
                      'Use the left ring finger to type X and the right one ' +
                      'to type . (dot).' +
                      '</p>',
@@ -583,7 +598,8 @@ var Units = {
         {
             'title': 'qp',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/littlefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left little finger to type Q and the ' +
                      'right one to type P.' +
                      '</p>',
@@ -637,7 +653,8 @@ var Units = {
         {
             'title': 'z/',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/littlefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left little finger to type Z and the ' +
                      'right one to type / (slash).' +
                      '</p>',
@@ -690,9 +707,10 @@ var Units = {
         {
             'title': "'",
 
-            'guide': '<p>' +
+            'guide': '<img src="img/littlefingers.jpg"/>' +
+                     '<p>' +
                      "Use the right little finger to type ' (single " +
-                     'quotation marks.' +
+                     'quotation mark).' +
                      '</p>',
 
             'subunits': {
@@ -735,9 +753,10 @@ var Units = {
 
         // Unit 14
         {
-            'title': 'shift',
+            'title': 'Shift',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/littlefingers.jpg"/>' +
+                     '<p>' +
                      'Press the shift key with the little finger. To type ' +
                      'a capital letter, first press and hold the shift key ' +
                      'with one hand, hit the letter with the appropriate ' +
@@ -805,39 +824,93 @@ var Units = {
 
         // Unit 15
         {
-            'title': 'simple passages',
+            'title': 'Practice Passages',
 
             'guide': '<p>' +
-                     'Type the simple passages with the correct fingers ' +
-                     'as practiced in the previous units.' +
-                     '</p>',
+                     'Type the practice passages with the correct fingers ' +
+                     'as practiced in the previous units. Type at least five' +
+                     ' passages before moving to next unit.</p>',
 
             'subunits': {
-                // Unit 15 - Hyperspace
-                'Hyperspace':
-                "To Riemann, Euclid's geometry was particularly sterile " +
-                'when compared with the rich diversity of the world. ' +
-                'Nowhere in the natural world do we see the flat, ' +
-                'idealized geometric figures of Euclid. Mountain ranges, ' +
-                'ocean waves, clouds, and whirlpools are not perfect ' +
-                'circles, triangles, and squares, but are curved objects ' +
-                'that bend and twist in infinite diversity.',
-
                 // Unit 15 - Vedanta
                 'Vedanta':
-                'Maya is a statement of the fact of this universe, of ' +
-                'how it is going on. People generally get frightened ' +
-                'when these things are told to them. But bold we must ' +
-                'be. Hiding facts is not the way to remedy.',
+                'Maya is a statement of the fact of this universe, of how it is going on. People generally get frightened when these things are told to them. But bold we must be. Hiding facts is not the way to remedy.',
+
+                // Unit 15 - Hyperspace
+                'Hyperspace':
+                'To Riemann, Euclid\'s geometry was particularly sterile when compared with the rich diversity of the world. Nowhere in the natural world do we see the flat, idealized geometric figures of Euclid. Mountain ranges, ocean waves, clouds, and whirlpools are not perfect circles, triangles, and squares, but are curved objects that bend and twist in infinite diversity.',
 
                 // Unit 15 - On Painting
                 'On Painting':
-                'The first thing to know is that a point is a sign which ' +
-                'one might say is not divisible into parts. I call a ' +
-                'sign anything which exists on a surface so that it is ' +
-                'visible to the eye. No one will deny that things which ' +
-                'are not visible do not concern the painter, for he ' +
-                'strives to represent only the things that are seen.'
+                'The first thing to know is that a point is a sign which one might say is not divisible into parts. I call a sign anything which exists on a surface so that it is visible to the eye. No one will deny that things which are not visible do not concern the painter, for he strives to represent only the things that are seen.',
+
+                // Unit 15 - Philosophy
+                'Philosophy':
+                'Philosophy is the study of general and fundamental questions about existence, knowledge, values, reason, mind, and language. Such questions are often posed as problems to be studied or resolved. Philosophical methods include questioning, critical discussion, rational argument, and systematic presentation. Philosophical questions can be grouped into various branches. These groupings allow philosophers to focus on a set of similar topics and interact with other thinkers who are interested in the same questions.',
+
+                // Unit 15 - Relativity
+                'Relativity':
+                'Lightning has struck the rails on our railway embankment at two places A and B far distant from each other. I make the additional assertion that these two lightning flashes occurred simultaneously. If I ask you whether there is sense in this statement, you will answer my question with a decided \'Yes.\' But if I now approach you with the request to explain to me the sense of the statement more precisely, you find after some consideration that the answer to this question is not so easy as it appears at first sight.',
+
+                //Unit 15 - Information technology
+                'Information Technology':
+                'Information technology is the use of computers to store, retrieve, transmit, and manipulate data or information. IT is typically used within the context of business operations as opposed to personal or entertainment technologies. IT is considered to be a subset of information and communications technology \'ICT\'. An information technology system \'IT system\' is generally an information system, a communications system or, more specifically speaking, a computer system including all hardware, software and peripheral equipment operated by a limited group of users.',
+
+                //Unit 15 - technology
+                'Technology':
+                'Technology is the sum of techniques, skills, methods, and processes used in the production of goods or services. The simplest form of technology is the development and use of basic tools. Technology has many effects. It has helped develop more advanced economies. Philosophical debates have arisen over the use of technology, with disagreements over whether technology improves the human condition or worsens it. Technology is often a consequence of science and engineering, although technology as a human activity precedes the two fields.',
+
+                //Unity 15 - Sciences
+                'Science':
+                'Science from the Latin word scientia, meaning \'knowledge\' is a systematic enterprise that builds and organizes knowledge in the form of testable explanations and predictions about the universe. Modern science is typically divided into three major branches that consist of the natural sciences, which study nature in the broadest sense, the social sciences which study individuals and societies and the formal sciences, which study abstract concepts. There is disagreement, however, on whether the formal sciences actually constitute a science as they do not rely on empirical evidence.',
+
+                // Unit 15 - Engineering
+                'Engineering':
+                'Engineering is the use of scientific principles to design and build machines, structures, and other items, including bridges, tunnels, roads, vehicles, and buildings. The discipline of engineering encompasses a broad range of more specialized fields of engineering, each with a more specific emphasis on particular areas of applied mathematics, applied science, and types of application. Engineering is often characterized as having four main branches, that is chemical engineering, civil engineering, electrical engineering, and mechanical engineering.',
+
+                //Unit 15 - Internet
+                'The Internet':
+                'The Internet \'or internet\' is the global system of interconnected computer networks that uses the Internet protocol suite \'TCP/IP\' to communicate between networks and devices. It is a network of networks that consists of private, public, academic, business, and government networks of local to global scope, linked by a broad array of electronic, wireless, and optical networking technologies. The Internet carries a vast range of information resources and services, such as the interlinked hypertext documents and applications of the World Wide Web \'WWW\', electronic mail, telephony, and file sharing.',
+
+                //Unit 15 - Debugging
+                'Debugging':
+                'Debugging is the process of finding and resolving bugs \'defects or problems that prevent correct operation\' within computer programs, software, or systems. The terms \'bug\' and \'debugging\' are popularly attributed to Admiral Grace Hopper in the 1940s. While she was working on a Mark II computer at Harvard University, her associates discovered a moth stuck in a relay and thereby impeding operation, whereupon she remarked that they were \'debugging\' the system. However, the term \'bug\', in the sense of \'technical error\', dates back at least to 1878 and Thomas Edison \'see software bug for a full discussion\'.',
+
+                //Unit 15 - Programming
+                'Programming':
+                'Programming is the process of designing and building an executable computer program to accomplish a specific computing result or to perform a specific task. Programming involves tasks such as: analysis, generating algorithms, profiling algorithms\' accuracy and resource consumption, and the implementation of algorithms in a chosen programming language \'commonly referred to as coding\'. Different programming languages support different styles of programming \'called programming paradigms\'. The choice of language used is subject to many considerations, such as company policy, suitability to task, availability of third-party packages, or individual preference. Ideally, the programming language best suited for the task at hand will be selected.',
+
+                // Unit 15 - Math Mysteries
+                'Math Mystery':
+                'The instructor was incredulous that this new student could add a hundred terms so quickly and he assumed that answer would be wrong. However, when all the other students had finally finished their work and placed their slates upon the table, the instructor turned Gauss\' slate over and read the correct answer: five thousand and fifty. How had Gauss done it? Gauss noticed that the first term, one, and the last term, a hundred, added together to be a hundred and one. Then he realized that the second term, two, and the next-to-last term, ninety nine, also added together to be a hundred and one. In fact, if he kept adding pairs of terms in this manner, he would get fifty pairs of sums, each sum equal to a hundred and one. Fifty multiplied by hundred and one is five thousand and fifty.',
+
+                // Unit 15 - The Code Book
+                'The Code Book':
+                'The next morning, Rivest handed the paper to Adleman, who went through his usual process of trying to tear it apart, but this time he could find no faults. His only criticism was with the list of authors. \'I told Ron to take my name off this paper,\' recalls Adleman. \'I told him that it was his invention, not mine. But Ron refused and we got into a discussion about it. We agreed that I would go home and contemplate it for one night, and consider what I wanted to do. I went back the next day and suggested Ron that I be the third author. I recall thinking that this paper would be the least interesting paper that I will ever be on.\' Adleman could not have been more wrong. The system, dubbed RSA \'Rivest, Shamir, Adleman\' as opposed to ARS, went on to become the most influential cipher in modern cryptography.',
+
+                // Unit 15 - Gamma-ray burst
+                'Wikipedia':
+                'Wikipedia abbreviated as WP, is a multilingual online encyclopedia created and maintained as an open collaboration project by a community of volunteer editors. It is the largest and most popular general reference work on the World Wide Web. It features exclusively free content and has no advertising. Wikipedia was launched on January fifteenth, two thousand and one, and was created by Jimmy Wales and Larry Sanger. With six point two million articles, the English Wikipedia is the largest of the more than three hundred Wikipedia encyclopedias. Overall, Wikipedia comprises more than fifty four million articles attracting one point five billion unique visitors per month. In two thousand and five, Nature published a peer review comparing forty two hard science articles from Encyclopedia Britannica and Wikipedia and found that Wikipedia\'s level of accuracy approached that of Britannica.',
+
+                // Unit 15 - Gamma-ray burst
+                'Gammaray burst':
+                'Gammaray bursts are extremely energetic explosions that have been observed in distant galaxies. They are the brightest and most energetic electromagnetic events known to occur in the universe. Most GRBs are billions of light years away from Earth, the explosions are both extremely energetic and extremely rare. A typical gammaray burst releases as much energy in a few seconds as the Sun will in its entire ten billion year lifetime. They are as rare as a few per galaxy per million years. It has been hypothesized that a gammaray burst in the Milky Way, pointing directly towards the Earth, could cause a mass extinction event. They were first observed in the late nineteen sixties. In October two thousand and eighteen, astronomers reported that a gravitational wave event detected in two thousand and seventeen, may have been produced by the same mechanism, that is the merger of two neutron stars.',
+
+                // Unit 15 - Africa
+                'Africa':
+                'Africa is the world\'s second-largest and second-most populous continent, after Asia in both cases. At about thirty million square kilometers including adjacent islands, it covers six percent of Earth\'s total surface area and twenty percent of its land area. With one point three billion people as of twenty eighteen, it accounts for about sixteen percent of the world\'s human population. Africa\'s average population is the youngest amongst all the continents; the median age in twenty twelve was nineteen point seven, when the worldwide median age was thirty point four. Despite a wide range of natural resources, the continent is the least wealthy per capita, in large part due to the legacies of European colonization in Africa and the Cold War. Despite this low concentration of wealth, recent economic expansion and the large and young population make Africa an important economic market in the broader global context.',
+
+                // Unit 15 - Eurasia
+                'Eurasia':
+                'Eurasia is the largest continental area on Earth, comprising all of Europe and Asia. Primarily in the Northern and Eastern Hemispheres, it is bordered by the Atlantic Ocean to the west, the Pacific Ocean to the east, the Arctic Ocean to the north, and by Africa, the Mediterranean Sea, and the Indian Ocean to the south. The division between Europe and Asia as two continents is a historical social construct, as they have no clear physical separation between them; thus, in some parts of the world, Eurasia is recognized as the largest of the six, five, or four continents on Earth. In geology, Eurasia is often considered as a single rigid mega block. However, the rigidity of Eurasia is debated based on paleomagnetic data. Eurasia covers around fifty five million square kilometres, or around thirty six percent of the Earth\'s total land area. The landmass contains well over 5 billion people, equating to approximately seventy percent of the human population.',
+
+                // Unit 15 - Americas
+                'Americas':
+                'The Americas is a landmass comprising the totality of North and South America. The Americas make up most of the land in Earth\'s Western Hemisphere and comprise the New World. Along with their associated islands, the Americas cover eight percent of Earth\'s total surface area and twenty eight percent of its land area. Humans first settled the Americas from Asia between forty two and seventeen thousand years ago. Decolonization of the Americas began with the American Revolution in the seventeen seventies and largely ended with the Spanish-American War in the late eighteen nineties. The Americas are home to over a billion inhabitants, two-thirds of whom reside in the United States, Brazil, and Mexico. The name America was first recorded in fifteen-zero-seven. The name was also used in the Cosmographiae Introductio, in reference to South America. America derives from Americus, the Latin version of Italian explorer Amerigo Vespucci\'s first name.',
+
+                // Unit 15 - Antarctica
+                'Antarctica':
+                'Antarctica is Earth\'s southernmost continent. It contains the geographic South Pole and is situated in the Antarctic region of the Southern Hemisphere, It is surrounded by the Southern Ocean. At fourteen million square kilometres, it is the fifth-largest continent and nearly twice the size of Australia. At zero point zero zero zero zero eight people per square kilometre, it is by far the least densely populated continent. About ninety eight percent of Antarctica is covered by ice that averages one point nine kilometre in thickness, which extends to all but the northernmost reaches of the Antarctic Peninsula. It is the coldest, driest, and windiest continent, and has the highest average elevation of all the continents. Most of Antarctica is a polar desert, there has been no rain there for almost two million years, yet eighty percent of the world freshwater reserves are stored there, enough to raise global sea levels by about sixty metres if all of it were to melt.'
             }
         },
 
@@ -845,7 +918,8 @@ var Units = {
         {
             'title': '58',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type 5 and the right one ' +
                      'to type 8.' +
                      '</p>',
@@ -893,7 +967,8 @@ var Units = {
         {
             'title': '49',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/middlefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left middle finger to type 4 and the right ' +
                      'one to type 9.' +
                      '</p>',
@@ -939,7 +1014,8 @@ var Units = {
         {
             'title': '67',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type 6 and the right one ' +
                      'to type 7.' +
                      '</p>',
@@ -984,9 +1060,10 @@ var Units = {
         {
             'title': '30',
 
-            'guide': '<p>' +
-                     'Use the left ring finger to type 6 and the right ' +
-                     'one to type 7.' +
+            'guide': '<img src="img/ringfingers.jpg"/>' +
+                     '<p>' +
+                     'Use the left ring finger to type 3 and the right ' +
+                     'one to type 0.' +
                      '</p>',
 
             'subunits': {
@@ -1029,7 +1106,8 @@ var Units = {
         {
             'title': '12',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/littlefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left little finger to type 1 as well as 2.' +
                      '</p>',
 
@@ -1065,13 +1143,313 @@ var Units = {
                 'Test':
                 '12 21 52 11 22 2 121 132 82 192 21 14 511 122 811 917; ' +
                 '12 months, 52 weeks, 121 points, 82 tosses, 192 attempts; ' +
-                'There are 12 months and 52 weeks in a year. ' + 
+                'There are 12 months and 52 weeks in a year. ' +
                 '211 is a prime number. Square of 11 is 121.'
             }
         },
         // Unit 21
         {
-            'title': 'passages',
+            'title': 'Number Passages',
+
+            'guide': '<p>' +
+                     'Type the number passages with the correct fingers as ' +
+                     'practiced in the previous units. Type at least five ' +
+                     'passages before proceeding to next unit.' +
+                     '</p>',
+
+            'subunits': {
+
+                //Unit 29 - Mathematical constant-e
+                'Mathematical constant-e':
+                'Number e \'Euler\'s number\' is aproximately 2.71828. Value of e to 50 decimal places is 2.71828 18284 59045 23536 02874 71352 66249 77572 47093 69995. On function of x power 1 divide by x, maximum occurs exactly at e. Function\'s maximum is 1.4446 6786 1009 7661 3365 \'to 20 decimal places\'. Also infinite iteration of x power x converges between 0.0660 and 1.4447. See further reading on Calculus with Analytic Geomory by Taylor and Francis, ISBN 978 0 87150 268 1 and Calculus By springer ISBN 978 0 378 90974 5. Intro to history of Math by Holt, Rinehart and Winston ISBN 978 0 03 029558 4. Derived Functions of Logarithmic Functions, Courier Dover pp. 337, ISBN 0 486 40453 6. See also Roger Cotes 1714, Logometria especially bottom of page 10, Porro eadem ratio est inter 2,718281828459 and The Mathematical Intelligencer. 28 2 1021. doi:10.1007/bf02987150.',
+
+                //Unit 27 - English wikipedia
+                'English Wikipedia':
+                'As of 11/2020, 11 percent of articles in all Wikipedias belong to the English language edition. Declining from more than 50 percent in 2003. As of 16 September 2020, there were 6,158,783 articles. It surpassed the 6 million mark on 23 01/2020. In 08/2019, it amounted to 16.1GB. Number of user accounts is 39,908,723, number of articles is 6,158,783, number of files is 890,452 and administrators are 1,130. Statistics of articles is as follow: Featured articles is 6,962, featured list 2,030, A class articles 2,139, good 34,302, B class 133,806, C class 345,654, Start class 1,851,016, Stub class 3,401,357, List 257,835, assessed 6,035,101, unassessed 487,572 and total articles are 6,522,673. By rating, top 56,429, High 202,002, Mid 784,326, Low 3,618,548, Unrated 1,861,368 and total again is 6,522,673. In 03/2013, 16.76 percent of articles were in English.',
+
+                //Unit 30 Golden ratio
+                'Golden ratio':
+                'Two quantities are in the golden ratio if their ratio is the same as the ratio of their sum to the larger of the two. The value 1.618 033 988 7 etc is a golden ratio of 1 plus root of 5 divide by 2. The golden ratio and of the Fibonacci sequence are intimately interconnected. The Fibonacci sequence 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, etc is closed form expression for the Fibonacci sequence. The golden ratio\'s decimal expansion can be calculated with 1 plus root of 5 divide by 2 with root of five being 2.236 067 977 499 789 696 4. Sources are Barnes and Noble Books. p. 62. ISBN 978 0 7607 5931 8, Teaching Mathematics in the Block pp. 44, 47, ISBN 1 883 001 51 X, A Musical Analysis. Cambridge University Press. ISBN 978 0 521 31145 8 and Richard Padovan \'1999\'. Proportion. Taylor and Francis. pp. 305 to 306. ISBN 978 0 419 22780 9.',
+
+                // Unit 30 - Fibonacci sequence
+                'Fibonacci sequence':
+                'In mathematics, the Fibonacci sequence is the sum of the two preceding ones, starting from 0 and 1. The beginning of the sequence is therefore 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, etc. Knowledge of the Fibonacci sequence was expressed as early as 450 BC to 200 BC. The conversion factor 1.609344 for miles to kilometers is one of application of Fibonacci sequence. The first 21 Fibonacci numbers Fn are 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765. When Fn is bidirectional the sequence becomes negative 21, 13, 8, 5, 3, 2, 1, and positive 1 0 1 1 2 3 5 8 13 21. A closed form expression of Fibonacci leads to golden ratio of 1.61803 39887 etc. Some math puzzle books present as curious the value of 1 divide by 9899 which is 0.0001 0102 0305 0813 2134 55. The first few Fibonacci prime are 2, 3, 5, 13, 89, 233, 1597, 28657, 514229, etc.',
+
+                //Unit 26 - Prime numbers
+                'Prime numbers':
+                'The first 25 prime numbers \'less 100\' are: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89 and 97. Euclid numbers are 1 plus \'2 . 3 . 5 . 7 . 11 . 13\' equals 59 . 509. The largest known primes by times are as follows, Mersenne prime 2 power 82,589,933 minus 1 with digits 24,862,048, Proth prime 10,223 x 2 power 31,172,165 plus 1 with digits 9,383,761, factorial prime 208,003 factorial minus 1 with digits 1,015,843, primorial prime 1,098,133 hash minus 1 with digits 476,311 and twin primes 2,996,863,034,895 x 21,290,000 plus/minus 1 with digits 388,342. The first 5 fermat primes are 3, 5, 17, 257, and 65,537. References; Dyslexia, Dyscalculia and Maths, Henderson, ISBN 978 1 136 63662 2, Math workbook for the SAT 1, Leff, ISBN 978 0 7641 0768 9. Mathematics Magazine. 75 \'1\': 18 to 29. doi:10.2307/3219180. JSTOR 3219180. MR 2107288.',
+
+                //Unit 30 - Africa
+                'Africa statistics':
+                'Africa is the second largest and populous continent. At about 30.3 million km with 1.3 billion people as of 2018. The median age in 2012 was 19.7 with worldwide being 30.4. The PPPs peaks of countries per peak year are Egypt 1,427,432 in 2020, Nigeria 1,215,389 in 2019, South Africa 804,688 in 2019, Algeria 668,827 in 2019, Morocco 327,251 in 2019, Ethiopia 253,102 in 2020, Libya 220,503 in 2007, Angola 200,830 in 2019, Tanzania in 198,652 in 2020. GDP of countries per peak years are Nigeria 568,496 in 2014, South Africa 416,879 in 2011, Egypt 353,003 in 2020, Algeria 213,810 in 2014, Angola 145,712 in 2014, Morocco 124,539 in 2020, Kenya 109,128 in 2020, Ethiopia 103,607 in 2020, Libya 79,759 in 2012 and Ghana 72,037 in 1982. The continent is believed to hold 90 percent of the world\'s cobalt, 90 percent of its platinum, 50 percent of its gold and 98 percent of its chromium.',
+
+                //Unit 28 - Real numbers
+                'Real number':
+                'Real number was introduced in 17th century. Consider rational number 415/93 which is 4.4624. 415/93 equals 4 plus 43/93, fractional part is reciprocal of 93/43 which is about 2.1628. Also 4 plus 1/2 equals 4.5 and 93/43 equals 2 plus 7/43. 43/7 equals 6 plus 1/7. Therefore 4 plus 1 divide 2 plus 1 divide 6 plus 1 divide 7 equals 415/93. Irrational numbers can be square root of 2, 1.41421356 and pie, 3.14159265. Some are infinite sequence shortened like 324.823122147. In number theory, Euler proved 2 power 31 minus 1 equals 2,147,483,647 is Mersenne prime. First 50 decimal digits of Pi are 3.14159 26535 89793 23846 26433 83279 50288 41971 69399 37510. First 20 digits in \'base 16\' are 3.243F 6A88 85A3 08D3 1319. First 5 sexagesimal \'base 60\' are 3;8,29,44,0,47. In convergent series 1/pi equals sum of 4k factorial times 1103 plus 26390k divide k factorial power 4 times 396 power 4k.',
+
+                //Unit 24 - Square root of 3
+                'Square root of 3':
+                'The square root of 3 is the positive real number. The first sixty digits are 1.73205 08075 68877 29352 74463 41505 87236 69428 05253 81038 06280 5580. In hexadecimal is 1.BB67 AE85 84CA A73B. The fraction 97/56 \'1.732142857\' is an approximation. Archimedes reported three is less than \'1351/780\' power 2 and greater than \'265/153\' power 2, accurate to 1/608400 \'six decimal places\' and 2/23409 \'four decimal places\', respectively. The square root of 3 also appears in algebraic expressions including the sines of 3, 12, 15, 21, 24, 33, 39, 48, 51, 57, 66, 69, 75, 78, 84, and 87. Sources are Archive for History of Exact Sciences, 15 \'2\' 115 to 140, doi:10.1007/bf00348496, JSTOR 41133444, MR 0497462, Mathematics of Computation. 22 \'101\' 234 to 235. doi:10.2307/2004806. JSTOR 2004806. Proc and Natl. Acad. Sci. U.S.A. 37 \'7\' 443 to 447. doi:10.1073/pnas.37.7.443. PMC 1063398. PMID 16578382.',
+
+                //Unit 22 - Natural logarithm of 2
+                'Natural logarithm of 2':
+                'The value of the natural logarithm of 2 is 0.693 147 180 559 945 309 417 232 121 458. Common logarithm is 0.301 029 995 663 981 195, its inverse is binary logarithm which is 3.321 928 095. Natural logarithm of 2 is represented as 1 minus 1/2 plus 1/3 minus 1/4 plus 1/5 minus 1/6 in harmonic series. The Engel expansion is 1/2 plus 1/2x3 plus 1/2x3x7 plus 1/2x3x7x9 etc. The following are logarithm of prime numbers, ln 2 is 0.693 147 180 559 945 309 417 232 121 458, ln 3 is 1.098 612 288 668 109 691 395 245 236 92, ln 5 is 1.609 437 912 434 100 374 600 759 333 23, ln 11 is 2.397 895 272 798 370 544 061 943 577 97, ln 13 is 2.564 949 357 461 536 736 053 487 441 57, ln 17 is 2.833 213 344 056 216 080 249 534 617 87, ln 19 is 2.944 438 979 166 440 460 009 027 431 89 and ln 23 is 3.135 494 215 929 149 690 806 752 831 81. Sources are J. ACM. 23 \'2\' 242 to 251. doi:10.1145/321941.321944. MR 0395314.',
+
+                //Unit 23 - Square root of 2
+                'Square root of 2':
+                'The square root of 2 is the \'1/2\'th power of 2. It is approximately 99/70 \'1.414 2857\'. The 65 decimal places are 1.41421 35623 73095 04880 16887 24209 69807 85696 71875 37694 80731 76679 73799. In hexadecimal is 1.6A09 E667 F3BC C908 B2F. The closest possible three place sexagesimal representation is 1 plus 24/60 plus 51/60squared plus 10/60cubed equaling 305470/216000 equaling 1.4142 1296. The Indian Sulbasutras \'c. 800 to 200 BC\', also estimates as follows; 1 plus 1/3 plus 1/3x4 minus 1/3x4x34 equaling 577/408 equaling 1.4142 1568 6274 5098 039. Babylonian method of estimation is the most commonly used, that is 3/2 equals 1.5, 17/12 equals 1.416 etc, 577/408 etc equals 1.4142 15 etc and 665857/470832 equals 1.4142 1356 2374 6 etc. Yasumasa Kanada\'s team in 1997 calculated its value to 137,438,953,444 decimal places. It also equals to 1 plus 1/2 minus 1/2x4 plus 1x3/2x4x6 minus 1x3x5/2x4x6x8 etc.',
+
+                //Unit 25 - Pi
+                'Mathematical Pi':
+                'Pi is a mathematical constant. It is approximately equal to 3.14159. Fractional approximations are 22/7, 355/113, 333/106, 52163/16604, 103993/33102, 104348/33215 and 245850922/78256779. The first 50 decimal digits are 3.14159 26535 89793 23846 26433 83279 50288 41971 69399 37510. The first 20 digits in hexadecimal \'base 16\' are 3.243F 6A88 85A3 08D3 1319. The first five sexagesimal \'base 60\' digits are 3;8,29,44,0,47. Zu Chongzhi, around 480 AD, calculated that pi is greater than 3.1415926 and less than 3.1415927 and approximated it to 355/113 or 3.14159292035 and 22/7 or 3.142857142857 by using Liu Hui\'s algorithm applied to a 12,288 sided polygon. Newton also used an arcsin to compute the 15 digits of pie in 1665 or 1666. The highest record of known digits of pie was broken repeatedly \'7,480 digits in 1957; 10,000 digits in 1958; 100,000 digits in 1961\' until 1 million digits were reached in 1973.'
+            }
+        },
+        // Unit 22
+        {
+            'title': '!@#$',
+
+            'guide': '<img src="img/qwerty.jpg"/>' +
+                     '<img src="img/leftfingers.jpg"/>' +
+                     '<p>' +
+                     'Use the left fingers, i.e littlefinger to type <b>!</b> ringfinger '+
+                     'to type <b>@</b> middlefinger to type <b>#</b> and forefinger to type <b>$</b></p>' +
+                     '<p>Note: Set your keyboard layout to "US keyboard layout" in image above.' +
+                     '</p>',
+
+            'subunits': {
+                // Unit 22 - !@#$
+                'Grip':
+                '$@!#@ #!$@$ !#!#$ @!#@$ $!@#@ #!$@# !$#@$ !$!#@ @#$!! #$@$@ #!!@$ #$!#@ @$!#! @$#@# !$$!@ ##@!$ #$@!@ !#$#$ !@$@# !#!@$ $!@#@ $!##@ $!!$# @#!$@ #@!$! $@##$ @!@$! #!$#@ !@#$@ $#!$@ !##@$ !#!@$ @$#!$ @!#@$ !#@#! $@#$! !$#@! #@$#$ @!!#$ @@$#! #!@$$ #!@!# @$@$# !$#!@ @$!#@ #$!!# $@@!$ #!@$# #!@$# !$@!@ #$@!# $#!@$ #@$!! $#@#@',
+
+                // Unit 22 - Words
+                'Words':
+                '#!@$# @#$@$ #@$#! $#@!@#@ !#@$ !@#$!$ #@#@$@ #@#$# @#!$#!$ !@$ @!#$ @$#!$# @#!#$! #!$!@ $@$!$! #$# @#!# @$@$# !#@$ @!@!$ #$#$@!$ !@#@ $@$!#@ $@$@#!@#$ #!@# $@!#$ #@#$ @#!@#@ !@!@$! @!$!#!@ $!# !$@#@ $!#@$#! #!$@$ !#@!@ !#!@ #$!#@$ #!$!$ #!@! @#$@$! #$# $!@!$! @$@# !@$# @#@!$ @$!@$! @#!# !$#@! $!@!@! #$!@$ !#$@!$ !@!@$ !$!#$@ #$!#!$@# !#$!@$ @$!$@$# !@$!#!@#!',
+
+                // Unit 22 - Control
+                'Control':
+                '$100 @2020! #itWorks #NOF easy@pass! $tryAgain$ #xFF03 @ hex #happy! #joyful! @VMSINSTAL #Onetimeinclass! #blessed! $Ulrich$ /dev/sda1@linux $15 @20 each! @smiley! $$money$$ @latest! 9090@666! $650 #retrieved string! ISBN 0!7897!2523! @#!$1999$!#@ Micro$oft $On#April!4@2011 very$tr@ng!Password# 18@907 $10 $50 and $100 @echo off',
+
+                // Unit 22 - Sentences
+                'Sentences':
+                'US$ !618@907! Isle @ Man in 1983. A #2 pencil! #key @ a phone! language is written C#! #FFAA00 color! LDA #10! $#array! Symphony #5! #S is set cardinality! ###, as a marker in text! #NOF is often used for fractured neck @ femur! #xFF03 @ hex number! $ is used in the ALGOL 68! $ is used @ the prompt command! $ matches the end of a line or $ mean excess money such as @ Micro$oft, George Luca$, Lar$ $Ulrich$, Di$ney, Chel$ea and GW$! @ is registered! @ is in email addresses! @VMSINSTAL at the command prompt! @array @@ prefixes',
+
+                // Unit 22 - Test
+                'Test':
+                '$ is a symbol! $1 read as 1 dollar. $ denominations are $1 $5 $10 $50 and $100! @ is commonly called the at symbol! Example #1, 7 widgets @ $2 per widget! Example uses are ssh jdoe@example.net and user@host! @ is commonly used to denote a reply, for instance @Jane! @ is used to represent the $ORIGIN in DNS! @echo off is a batch command! Emails john@francis.com gonzaga@novitiate.org and info@jsweb.org! # is used on social networks such as #bluesky #blacklivesmatter and #me2! # is used in C program for special keywords! topics can be #WhydidIsaythat, #Worstfirstdate, to #Onetimeinclass!'
+            }
+        },
+        // Unit 23
+        {
+            'title': '&*()',
+
+            'guide': '<img src="img/qwerty.jpg"/>' +
+                     '<img src="img/rightfingers.jpg"/>' +
+                     '<p>' +
+                     'Use the right fingers, i.e forefinger to type <b>&</b> middlefinger '+
+                     'to type <b>*</b> ringfinger to type <b>(</b> and littlefinger to type <b>)</b></p>' +
+                     '<p>Note: Set your keyboard layout to "US keyboard layout" in image above.' +
+                     '</p>',
+
+            'subunits': {
+                // Unit 23 - &*()
+                'Grip':
+                ')*(&& *())( &*()* &&)*( )&(*) *&()* (&*)( &(*)& (&)** ()&)& *(()* &*()& )*(&& )*()& (**&) (*)&( &)*() &*(() *&&)( **)(& (*)&) (*&*( )&)(* &()&* &(*)* &())( &*&() **&() ()&*) *(&*& ()&*) ()&*( )(&** (&))( *&)(* &&(*) *)(&* (&)(& *)&)( *)*&( &)*(* &()&) *(&*( )&()* *(&)) *&(*( )&&() *)*(& &*()( *&)&* )(*(& )&)*( *)&(& )*(()',
+
+                // Unit 23 - Words
+                'Words':
+                '&)*&( &)(&) *&)*( &*)& *&)&) &*(&*) &*(&*) (&*)(&( &*&) *(&(&) *(&*(& *)(&* )&*&* (&*) (&*)& (&(&* (&*)( &)&*( &*)(& *(&)& *(&*) (&*)( &*)( &*&) &)&)* (&*) (&*)(& *)&)* (&*&) &*(&* (&)&)* (&*(&*) (&*)(&* )(&* (&*)( &*&) (&*)& *(&)& *(&* &*&( &*&() *)&) *&(&*) &)&) (&*)( &*)(&*) &)*(&* )(&*) (&*)( &*(&*) (&*)& )&*&* &*(&( &*)(&*',
+
+                // Unit 23 - Control
+                'Control':
+                '& #NOF ALGOL 68! &C (etC) logogram A&P Tiffany & Co AT&T, #FFAA00 color! R&D (4 & 2) is zero HC(CH3)3 (isobutane) test & 1.38064852(79) &func, &a &FF Doc* and D*ment* #xFF03 @ hex! \'b*ll*cks\' @@ prefixes $Ulrich$ Ca(NO3)2 (calcium nitrate) !618@907! A* search or C*-algebra (*(@VMSINSTAL) *) A* (\'A star\') p* is the #key @ a phone &#38 &amp HTM &#65120',
+
+                // Unit 23 - Sentences
+                'Sentences':
+                'Doc* and D*ment* would return this file e.g &x, &func, &a &FF for decimal 255 x, #FFAA00 color! &#38 &amp HTM &#65120 & bitwise AND \'*action*\' & 1.38064852(79) &func, &a &FF B&B (bed and breakfast), and P&L (profit and loss) #xFF03 @ hex! \'b*ll*cks\' @@ prefixes  !618@907! A* search or C*-algebra (*(@VMSINSTAL)*) A* (\'A star\') & is collaboration than \'and\' Court, (1998) 54.',
+
+                // Unit 23 - Test
+                'Test':
+                'A&P (supermarkets), Tiffany & Co, AT&T (American Telephone and Telegraph) are firms. Emphasis like (What? Yes, that was her name!) 5** is the highest level in HKDSE \'*action*\' signifies action. #bluesky #blacklivesmatter and #me2 are social tags. Word *ainlif is a form. $1 reads as 1 dollar and ssh jdoe@example.net and username@localhost! are emails. () are used in chemistry e.g. HC(CH3)3 (isobutane) Ca(NO3)2. The &#38 are for bitwise AND. 107* means \'107 not out\'. * signify exponent like 5**3 Ruby and Python. In programming /* This is comment */ (*(comment are ignored) *).'
+            }
+        },
+        // Unit 24
+        {
+            'title': '!@#$&*()',
+
+            'guide': '<img src="img/qwerty.jpg"/>' +
+                     '<img src="img/allfingers.jpg"/>' +
+                     '<p>' +
+                     'Use all fingers, that is: the left fingers with littlefinger to type <b>!</b> ringfinger '+
+                     'to type <b>@</b> middlefinger to type <b>#</b> and forefinger to type <b>$</b>.' +
+                     'The right fingers with forefinger to type <b>&</b> middlefinger '+
+                     'to type <b>*</b> ringfinger to type <b>(</b> and littlefinger to type <b>)</b></p>' +
+                     '<p>Note: Set your keyboard layout to "US keyboard layout" in image above.' +
+                     '</p>',
+
+            'subunits': {
+                // Unit 24 - !@#$&*()
+                'Grip':
+                '#(*)@ &#$!! @$(*& )($(! @$&*# )@#&) !*#(! )!@** &&)($ $#@$) ((*$* @@&)# &!!#* !@$$# (*#@) &(!&) (#$$@ !&@#& **)(! )$)@@ #!($* &(*!& )#!*$ )$()( &!@@# &#*$$ &#@)! (&@*( #)!*@ #!*&$ #$!() )&(*@ (*(#* $#@)! &$)!@ &!&@# *)@($ (!#*$ &)$*# (!@#* !()@& )$&*& #(@$& $#)@! (!)*$ #(#*) (*&!) &!@$@ @(*(* $@!)# #)&&$ !*#(& @*(!@ )&$)#',
+
+                // Unit 24 - Words
+                'Words':
+                '@#(@& !($@* @#$#! $&!)&# ()!@* @(!(& @#$*) !#$*& (*)#@) *(#$*$ &)*!#@ #$!#& #)*!& #@!@& #@($*( $&@& $#@)*# $)#!&@ (#*$# @)*!@$ *@#$@) @!#)!& @(#)@ $#&$ @!(@&$ )@*!@ #(&#& @$@*#@ (#@&( #$!$ !(@!*# @#*(@$ #@&#$ @$!&* !(!()# &$)& $!*#$ )(@)$@ #$#@) *#@#$ !@$)*# $#(#@ @!#!(& *#$&!)@ #@#& !@#@) @&*)@ !(&#(# (#@$)& @(@#& *&*(*)#) !$#&',
+
+                // Unit 24 - Control
+                'Control':
+                '#bluesky and #me2 are tags & #NOF ALGOL $1 reads as 1 dollar 68! (4 & 2) is 0, (4 & 5) is 4 &C (etC) logogram The 107* means \'107 not out\' A&P Tiffany & Co AT&T, #FFAA00 color! * is in C*-algebra e.g &x, &func R&D (4 & 2) is zero HC(CH3)3 (isobutane) test & 1.38064852(79) &func, &a &FF Doc* and D*ment* #xFF03 @ hex! \'b*ll*cks\' @@ prefixes $Ulrich$ Ca(NO3)2 (calcium nitrate).',
+
+                // Unit 24 - Sentences
+                'Sentences':
+                '\'b*ll*cks\' (bollocks) 61*. * is in C*-algebra e.g &x, &func. 5** is highest in HKDSE \'*action*\'. $ is a symbol for $100! #bluesky and #me2 are tags. *ainlif is a form. $1 reads as 1 dollar. root@local.net! is address. () are used in chemistry e.g. Ca(NO3)2. The 107* means \'107 not out\'. 5**3 is exponent. In coding /* This is comment */. (4 & 2) is 0, (4 & 5) is 4.',
+
+                // Unit 24 - Test
+                'Test':
+                'A&P (supermarkets), Tiffany & Co are firms. * is in A* search algorithm or C*-algebra. 5** is the highest level in HKDSE \'*action*\' signifies action. $ is a symbol for $10 $50! #bluesky #blacklivesmatter and #me2 are social tags. Word *ainlif is a form. $1 reads as 1 dollar and ssh jdoe@example.net and root@localhost! are emails. () are used in chemistry e.g. HC(CH3)3 (isobutane) Ca(NO3)2. The &#38 are for bitwise AND. 107* means \'107 not out\'. * signify exponent like 5**3 Ruby and Python. In programming /* This is comment */ (*(comment are ignored) *) with *luck or luck*.'
+            }
+        },
+        // Unit 25
+        {
+            'title': '`-=~%^_+',
+
+            'guide': '<img src="img/qwerty.jpg"/>' +
+                     '<img src="img/littleandforefingers.jpg"/>' +
+                     '<p>' +
+                     'Use the following fingers: the left littlefinger to type <b>`</b> and <b>~</b> right littlefinger to type <b>-</b>, <b>_</b>, <b>=</b> and <b>+</b> left forefinger to type <b>%</b> and right forefinger to type <b>^</b>.' +
+                     '<p>Note: Set your keyboard layout to "US keyboard layout" in image above.' +
+                     '</p>',
+
+            'subunits': {
+                // Unit 25 - `-=~%^_+
+                'Grip':
+                '-%_`` +^%~~ =+-_= ^~-%_ =`~=+ -^+%` _^^~+ `-^+_ `-=_% %=~^` =%+~^ _-+%- ~_=`+ %^-%- _`~_= ~=+^` ``=-+ ~^_~_ %+-^% =_%`+ %_=~~ +`^-= -^_`^ ~=+%_ +=--^ ~%`%_ ^=-=- ++~%^ `_~`_ `=-%_ `%~^+ -+=~^ `^_%= %~_^- -~+=+ ``+%` ==%^_ ~^~-_ -+=%_ ~=-++ ~`^_% `-^%= `~%^- -=+~_ _+^`= _^~-+ +%^-` %~`_= =+~+= ^``-% ~_^_- %`%`~ %=-+- ^_=+~',
+
+                // Unit 25 - Words
+                'Words':
+                '^~_^ %~_+ %_^% _~=_ +%~_ %=~ =`+~ +%+= ^_~= +~%=~ _+~^ ~%`+ ~^=_ `%_^ =~`= %~=^ _^%~^+ %`^% ^~+_~ =~%_ ~%=`% ~=%^`+ _^=~^ %=^~ _%+~ %^~ %`~ +_%~ `^~%+ ~^=^` =+~`+ ^%~`= _^`=~ ^%_`= ~`=^% _`%~^ =_^%~ _=~%^ %=~%^ =_`%~ _~`= %^~` %_=`^+ `~+%=~ _+=%_~ =%^~=+ %^~+=% =~%`= `%_^~+ %+=^~_ %^=_~^+ `^+`~%= _`=^=% `~^+=~ =%`^_ +~^%` %^~`%+ ~%=^',
+
+                // Unit 25 - Control
+                'Control':
+                '~ is for ~approximation~. Used_in *E` and Hawai`i. In DOS %1, %2, are parameters. `..` is_spacing + and - = positive_and_negative /* %Use the `printf` function.% */ -5 is minus-five -5^2 = +25 but 0-5^2 = -25 ((x+1)^2 = x^2+2x+1). == means_equivalent team~~insert(`Jane`), ~~insert(`Joe`) sign % e.g. +50% `Sales_increased_by +24%`. Caret ^ is V-shaped eg xor (for ^) and xor_eq (for ^=)',
+
+                // Unit 25 - Sentences
+                'Sentences':
+                'Brian`s_Theater_is_in_Hawai`i and U+003D=EQUALS-SIGN, `In MD ``` indicate code`. + and - = %positive% and %negative%. -HYPHEN- or -Dash used a pair -- = em dash. -x or -y can be -xy. See ((x+1)^2 = x^2+2x+1). Tilde ~ is common. Example ~30 or ~janedoe or backup_names filename.~1~, filename.~2~. In DOS %1, %2 = parameters, %VAR1% = environment_variable. Uses of Symbol ^ are xor (for ^), xor_eq (for ^=) and (3^5+6^7)',
+
+                // Unit 25 - Test
+                'Test':
+                'In SQL, SELECT * FROM table WHERE fullname LIKE `Lisa %` returns names starting with `Lisa`. In DOS %1, %2 = parameters. Brian`s_Theater_is_in_Hawai`i and U+003D=EQUALS-SIGN, `In MD ``` indicate code`. + and - = %positive% and %negative%. -x or -y can be -xy. .NET references through ClassName^. See ((x+1)^2 = x^2+2x+1). Tilde ~ is common. -HYPHEN- or -Dash used a pair -- = em dash. Example ~30 or ~janedoe or backup_names filename.~1~, filename.~2~. %VAR1% = environment_variable. Uses of Symbol ^ are xor (for ^), xor_eq (for ^=) and (3^5+6^7). Integer#=== and Range#=== are different.'
+            }
+        },
+        // Unit 26
+        {
+            'title': '`-=~!@#$%^&*()_+',
+
+            'guide': '<img src="img/qwerty.jpg"/>' +
+                     '<img src="img/allfingers.jpg"/>' +
+                     '<p>' +
+                     'Use all fingers, that is: the left fingers with littlefinger to type <b>!</b> ringfinger '+
+                     'to type <b>@</b> middlefinger to type <b>#</b> and forefinger to type <b>$</b>.' +
+                     'The right fingers with forefinger to type <b>&</b> middlefinger '+
+                     'to type <b>*</b> ringfinger to type <b>(</b> and littlefinger to type <b>)</b>, the left littlefinger to type <b>`</b> and <b>~</b> right littlefinger to type <b>-</b>, <b>_</b>, <b>=</b> and <b>+</b> left forefinger to type <b>%</b> and right forefinger to type <b>^</b>.</p>' +
+                     '<p>Note: Set your keyboard layout to "US keyboard layout" in image above.' +
+                     '</p>',
+
+            'subunits': {
+                // Unit 26 - `-=~!@#$%^&*()_+
+                'Grip':
+                '!#`)* ^~&$_ %(@+- =^=_% (#&$* )@-`+ ~!-=( &*)~+ ^_!$# `%@+) &%(#@ _=!~- *^`$* _&=)@ ^`$~# (!+%- $^`+* &!-)= ~@%#( _&*(! _`~=% @)^$+ -#^!) =@(#~ &_*$% +-`%= @)&!+ -(*$^ _#`~( %$~^! #+`=- &@*)_ &($@- !`%^+ ~*_)= #%&)+ ~#(^- @_*!` $=*~) #(+@& =^`-! $_%$@ (*_`= ^#~-! %)&+- +%)@` ^#~&_ !($*= _@&`( ~=+#- ^%!$) *!~(# *%+@^ _`=)&',
+
+                // Unit 25 - Words
+                'Words':
+                '(&=_!* +$`@^- *-&%)` ^#*_( #_%+@*& =*-#(^ $)&#@ (!-^_ &@*%^` =&@*`!^ #~%&@^ &`^#)= =$@)_!* _*=(@% &~ #)* _&~^ +`_~$) ^+*$& @*!-` $&+^@ ~*=&`! (#@_*) &$*_^% @!(_#) &_+=*$ ^)&%*% &*_($ +*@#=)% *&#@_% !%(!&$ #@*_( %`^(^^*) =*^!(& %@*$# @%*`& ^@!)$-` #*^&_) #%=(! $*)~@+ `$#%^~ -*+@&_! %&_(%$+ #)*$% ^=@`+$(@ &#)=+! `_-+@*) -!+%)*% &^@%_ #%^&!) +&^)_!(-',
+
+                // Unit 26 - Control
+                'Control':
+                'Ca(NO3)2 is in chemistry. Color Purple is #2E0854. 5**3 is exponent, While -5^2 is 25, 0-5^2 is -25. #bluesky&#me2 are tags, -3 is a result of 2-5. Range (1800..1899)==1844 is true while 1844===(1800..1899) is false & == means equivalent! ((1^5+x)^2=x^2+2x+1)! Note x ~ y means they_have_same_magnitude! PATH=%PATH% is sys variable. `~42` means `approximately 42` & `~$10` means `about_10_dollars`.(*This is comment*) @echo off is_in_batch, jdoe@example.net is an email. Notes of $ are $10,$50&$100! In DOS %1, %2, are_parameters.',
+
+                // Unit 26 - Sentences
+                'Sentences':
+                'Note that () are used in chemistry e.g. HC(CH3)3. Color orange is #FFAA00. 5**3 is exponent, ((1^5+x)^2=x^2+2x+1)! #bluesky&#me2 are tags, -3 is a result of 2-5. Range (1800..1899)==1844 is true while 1844===(1800..1899) is false & == means equivalent! Note x ~ y means they_have_same_magnitude!, `~42` means `approximately 42` & `~$10` means `about_10_dollars`./*This is comment*/ @echo off is_in_batch, jdoe@example.net is an email. Notes of $ are $10,$50&$100! In DOS %1, %2, are_parameters. PATH=%PATH% is sys variable. While -5^2 is 25, 0-5^2 is -25.',
+
+                // Unit 26 - Test
+                'Test':
+                'Accent ` is in Hawai`i!, #bluesky&#me2 are tags, (-x or -y) can be (-xy) & -3 is a result of 2-5. Range (1800..1899)==1844 is true while 1844===(1800..1899) is false & == means equivalent! Note x ~ y means they_have_same_magnitude!, `~42` means `approximately 42` & `~$10` means `about_10_dollars`./*This is comment*/ @echo off is_a_batch_command, jdoe@example.net is an email & user@host is in ssh. Color orange is #FFAA00. Notes of $ are $10,$50&$100! In DOS %1, %2, are_parameters. %VAR1% is an environment variable. While -5^2 is 25, 0-5^2 is -25, Also ((1^5+x)^2=x^2+2x+1)! 5**3 is exponent.'
+            }
+        },
+        // Unit 27
+        {
+            'title': 'qwe[]\\\'zqwe{}|"z',
+
+            'guide': '<img src="img/qwerty.jpg"/>' +
+                     '<img src="img/rightlittlefinger.jpg"/>' +
+                     '<p>' +
+                     'Use the right littlefinger to type <b>[</b>, <b>]</b>, <b>{</b>, <b>}</b>, <b>\\</b> and <b>|</b>' +
+                     '<p>Note: Set your keyboard layout to "US keyboard layout" in image above.' +
+                     '</p>',
+
+            'subunits': {
+                // Unit 27 - qwe[]\'zqwe{}|"z
+                'Grip':
+                '\\"qq{ ez]}| we \'wz ["{[e z}qw \' e|]qz \\w \\{z eeqz" wwq|} \'][ \'] q}q \\z |"[zw e{ew" ew|zq [{] \\ \' }wzqe {eq| \' \\e}q" wz[zw ]q \'|{ we}q[ wezz \\ ]"][q \'ze"w q|{ez \\}w}" ew \'|[ ] \\q{q zwez{ }wz \'] qwz[e \\e"|q qq] \\w [}we| {z"ez \'z \'ew {w[qz }q|]" \\e"zq w \'z]| eew{ \\ q[}q[ \\w \'ew "z|ze }]q{} q" \' \\z ee{zw [|qw] "e[z{ e]z}q ww \\| \' q][e| ewwq" zqz \'{',
+
+                // Unit 27 - Words
+                'Words':
+               'q{"ze []w} ][ewe} w|e] {]ee{| qzeq]e ]z{wz" \'z{"wq\\e "q|{zz{[e |"{ \\z{ qq|w} \'ze e|"w|q[ w|ew{q "|z \'{e w{| \\}q] q \'{zz \\q |"e[]{w |}e[qz{ }["]} w \\z}q \' w] \\"q} q|"z{[ \' |["]"wzz {|q \'z| e"}][]| "[wq{z} [{] \\[z ]q}wze \'z[{]e| \\|q \'{"[ w|{"|w\'{ \'q"]z[ w]z \']{ e"[zwq| \\] \'z[w {w] \\e}| "[w]\' \\ ["}z]{ ]w \\q} \'z}][ww" }[|{ \\ \'w"z \\e[{ }|[ \'{ }|]zz{[ |w{[wq \\}',
+
+                // Unit 27 - Control
+                'Control':
+                'A [{"bracket"}] is either of two tall fore "[" | back-facing "]" punctuation marks commonly used to \\isolate\\ {a segment of "text" or "data"} from its "surroundings". Names for various "bracket symbols" are: { } - "braces", ["UK" | "US"], {curly|brackets}, [definite|brackets], \\{swirly|brackets}\\, \\{curly|braces}\\, [birdie|brackets], [French|brackets], [Scottish|brackets], {squirrelly|brackets}. The various [{bracket}] characters are "frequently" used in many \\programming-languages\\. In JavaScript "{}" symbols are referred to as "braces"',
+
+                // Unit 27 - Sentences
+                'Sentences':
+                'Various [{bracket}] characters are used in \\{programming|languages}\\ as ||operators|| or for other "syntax-markup". In \\{C-like languages}\\, |{| and |}| are used to delimit a [code|block]. In C | C++ | Java and other \\{C-derived|languages}\\ as well as in \\{Scheme-influenced|languages}\\ that have adopted [{C/Java}] "syntax". The notation "[a,c)" is used to indicate an [interval] from {a} to {c} that is {inclusive} of "a" but [exclusive] of "c". That is, [5, 12) would be the [set] of all {real numbers} between "5" and "12", including [5] but not [12].',
+
+                // Unit 27 - Test
+                'Test':
+                'In {some} [European|countries], the "notation" [5, 12[ is also used like the [{notation}] "[a,c)", to {indicate} an \\interval\\ from {a} to {c} that is [inclusive] of {a} but \\exclusive\\ of {c}. In [group|theory], the \\commutator\\ [g, h] is [commonly|defined] as [{g - 1 h - 1 g h}]. In [ring|theory], the \\commutator\\ "[a, b]" is defined as a "b - b a". Furthermore, in [ring|theory], [{braces}] denote the \\anticommutator\\ where {a, b} is defined as |a b + b a|. When "quoted" \\material\\ is in any way |altered|, the \\alterations\\ are [{enclosed}] in [square|brackets].'
+            }
+        },
+        // Unit 28
+        {
+            'title': 'qwe;z,./qwe:z<>?',
+
+            'guide': '<img src="img/qwerty.jpg"/>' +
+                     '<img src="img/rightlittlefinger.jpg"/>' +
+                     '<p>' +
+                     'Use the right littlefinger to type <b><</b>, <b>></b> and <b>?</b>' +
+                     '<p>Note: Set your keyboard layout to "US keyboard layout" in image above.' +
+                     '</p>',
+
+            'subunits': {
+                // Unit 28 - qwe;z,./qwe:z<>?
+                'Grip':
+                'eqzzw ,;<eq >:.?/ wew;q ?./>z q:zew <,/>, q:;.e w?qzw z<e?; q<zqz e/.w> e:w,/ ;w?eq >z.ew z,<q: <.?e: ewwqz q,z/> ;zw>q :?z<w ,.qee /;ew. ?:qw> ,<;ez /qz<w weqqz .:>?z e;/,q wq>z/ ,zee< ?:.w; wew<; :eq>z z,.q/ ?.?,z e/:zw q;<wq e>e/< :?zw> e;,.z qqw;. ez,:w qe><q /zw?/ ;<q:, >zqwe we.z? w<,?> ee;wq .qzz/ :qez> <,?.: zew/;',
+
+                // Unit 28 - Words
+                'Words':
+                'zew?,:e zw<:/w. qew>/w z>qw:< ,zqz/.: ,/:q<zw <zwq:, wz.:/, z</<?;w e<:/zq w?>zq:e <qzqe./? wq<ze/ wq:<?/ee< w:q?q w>?/;,e ze,w;qe qeq/:z /q./;w< :>w?/z<q w.eq;<q/?, >q.eww/ z,eq<,; e<:w.z? q,wwe?< e;ze/zq> /we;qz<, wz<q,/ :wezq>< z/eqw; eq/we,/ w>;wq<? ewz<z:, ez:/qz>;wee .ez;q. <wz>.we eq><ze/; e>eqz/< qe.ze/w z:/zeqw>? we?e/<, w:?;ww<,',
+
+                // Unit 28 - Control
+                'Control':
+                'Are the <<less-than<< and >>greater-than>> mathematical <<symbols>> ? Do they denote an <inequality> between two values? Does the notation a < b means that a is less than b? Or does the notation a > b means that a is greater than b? Has < been found in <documents> dated as far back as the 1560s? Can <<typical>> usage of <> include 1/2 < 1 and -2 < 0 ? Can the double less-than sign <<  be used for an <approximation> ?, of the much-less-than sign?. All previous questions can be answered yes! In Bash and Perl <<EOF denotes the beginning of a document.',
+
+                // Unit 28 - Sentences
+                'Sentences':
+                'In <C> and <C++>, does operator << represent a binary left shift? In the <C++> Standard Library, does operator <<, when applied on an <output> stream, acts as insertion operator? and <performs> an output operation on the <stream>? In Ruby, does the operator << acts as append <operator>? In <XPath> does the << operator returns <true> if the <left-operand> precedes the <right-operand>? In <PHP>, does the operator <<<OUTPUT is used to <denote> the <beginning> of a <heredoc> statement? In <Java>, <C>, and <C++>, is the operator >> the <right-shift> <operator>?',
+
+                // Unit 28 - Test
+                'Test':
+                'The symbols < and > first appear in <<Artis Analyticae Praxis>> and <<Aequationes Algebraicas Resolvendas>>. Do <BASIC> and <C-family> languages (including <Java> and <C++>) use the operator > to mean ">>greater-than>>"? In <Lisp-family> languages, is ">" a function used to mean ">>greater than>>"? In <Coldfusion> and <Fortran>, operator, does .GT. means ">>greater-than>>"? Is the double greater-than sign >> used for an <approximation>? In <XPath> the >> does the operator return <true> if the left operand follows the <right-operand>?'
+            }
+        }
+
+
+
+        ,
+        // Unit 23
+        {
+            'title': 'Roman Pontiffs',
 
             'guide': '<p>' +
                      'Type the passages with the correct fingers as ' +
@@ -1081,52 +1459,132 @@ var Units = {
                      '</p>',
 
             'subunits': {
-                // Unit 21 - Relativity
-                'Relativity':
-                'Lightning has struck the rails on our railway embankment ' +
-                'at two places A and B far distant from each other. I ' +
-                'make the additional assertion that these two lightning ' +
-                'flashes occurred simultaneously. If I ask you whether ' +
-                'there is sense in this statement, you will answer my ' +
-                'question with a decided "Yes." But if I now approach ' +
-                'you with the request to explain to me the sense of the ' +
-                'statement more precisely, you find after some ' +
-                'consideration that the answer to this question is not ' +
-                'so easy as it appears at first sight.',
+                // Unit 22 - Pope Clement XII
+                'Clement XII':
+                'Pope Clement XII (Latin: Clemens XII; 7 April 1652 - 6 February 1740), born Lorenzo Corsini, was head of the Catholic Church and ruler of the Papal States from 12 July 1730 to his death in 1740. Lorenzo Corsini was born in Florence in 1652 as the son of Bartolomeo Corsini. Corsini studied at the Jesuit Collegio Romano in Rome and also at the University of Pisa where he earned a doctorate in both civil law and canon law. The pope named five new saints during his reign with the most notable being Vincent de Paul. He also beatified eight others including his predecessor Pope Benedict XI. Clement XII died on 6 February 1740 at 9:30am due to complications from gout. His remains were transferred to his tomb in the Basilica of Saint John Lateran on 20 July 1742. Pope Clement XII\'s tomb is in the Capella Corsini of the Basilica of St. John Lateran and was completed by the sculptors Maini and Monaldi. His bust was completed by Filippo della Valle.'
+                ,
 
-                // Unit 21 - Mathematical Mysteries
-                'Mathematical Mysteries':
-                'The instructor was incredulous that this new student ' +
-                'could add 100 terms so quickly and he assumed that answer ' +
-                'would be wrong. However, when all the other students ' +
-                'had finally finished their work and placed their ' +
-                "slates upon the table, the instructor turned Gauss' " +
-                'slate over and read the correct answer: 5050. How had ' +
-                'Gauss done it? Gauss noticed that the first term, 1, ' +
-                'and the last term, 100, added together to be 101. Then ' +
-                'he realized that the second term, 2, and the next-to-last ' +
-                'term, 99, also added together to be 101. In fact, if he ' +
-                'kept adding pairs of terms in this manner, he would get ' +
-                '50 pairs of sums, each sum equal to 101. Fifty multiplied ' +
-                'by 101 is 5050!',
+                // Unit 23 - Clement XIII
+                'Clement XIII':
+                'Pope Clement XIII (Latin: Clemens XIII; 7 March 1693 - 2 February 1769), born Carlo della Torre di Rezzonico, was head of the Catholic Church and ruler of the Papal States from 6 July 1758 to his death in 1769. He was installed on 16 July 1758. His pontificate was overshadowed by the constant pressure to suppress the Society of Jesus but despite this, he championed their order and also proved to be their greatest defender at that time. He was also one of the few early popes who favoured dialogue with Old Catholic Protestants and to this effect hoped to mend the schism with the Catholic Church that existed in England and the low countries. Born to Giovanni Battista Rezzonico and Vittoria Barbarigo, his brother was Aurelio. He received a Jesuit education in Bologna and later studied at the University of Padua where he obtained his doctorate in canon law and civil law. From there, he travelled to Rome where he attended the Pontifical Academy of Ecclesiastical Nobles.',
 
-                // Unit 21 - The Code Book
-                'The Code Book':
-                'The next morning, Rivest handed the paper to Adleman, ' +
-                'who went through his usual process of trying to tear ' +
-                'it apart, but this time he could find no faults. His ' +
-                'only criticism was with the list of authors. "I told ' +
-                'Ron to take my name off this paper," recalls Adleman. ' +
-                '"I told him that it was his invention, not mine. But ' +
-                'Ron refused and we got into a discussion about it. We ' +
-                'agreed that I would go home and contemplate it for one ' +
-                'night, and consider what I wanted to do. I went back the ' +
-                'next day and suggested Ron that I be the third author. I ' +
-                'recall thinking that this paper would be the least ' +
-                'interesting paper that I will ever be on." Adleman could ' +
-                'not have been more wrong. The system, dubbed RSA ' +
-                '(Rivest, Shamir, Adleman) as opposed to ARS, went on to ' +
-                'become the most influential cipher in modern cryptography.'
+                // Unit 24 - Pope Clement XIV
+                'Clement XIV':
+                'Pope Clement XIV (Latin: Clemens XIV; 31 October 1705 - 22 September 1774), born Giovanni Vincenzo Antonio Ganganelli, was head of the Catholic Church and ruler of the Papal States from 19 May 1769 to his death in 1774. He is the last pope to take the pontifical name of "Clement" upon his election. He is best known for his suppression of the Society of Jesus. He initially studied at Verucchio but later received his education from the Society of Jesus at Rimini from 1717. He also studied with the Piarists of Urbino. Ganganelli entered the Order of Friars Minor Conventual on 15 May 1723 in Forli and taking the name to Lorenzo Francesco. He did his novitiate in Urbino where his cousin Vincenzo was a friar. He was professed as a full member of that order on 18 May 1724. He was sent to the convents of Pesaro, Fano and Recanati from 1724 to 1728 where he did his theological studies. He continued his studies in Rome under Antonio Lucci and obtained his doctorate in theology in 1731.',
+
+                // Unit 25 - Pope Pius VI
+                'Pius VI':
+                'Pope Pius VI (25 December 1717 - 29 August 1799), born Count Giovanni Angelo Braschi, was head of the Roman Catholic Church and ruler of the Papal States from 15 February 1775 to his death in 1799. Pope Pius completed his studies in the Jesuit college of Cesena and receiving his doctorate of both canon and civil law in 1734. It is perhaps due to Pius VI, that the Jesuits managed to escape dissolution in White Ruthenia and Silesia. In 1792, the pope considered the universal re-establishment of the Society of Jesus as a bulwark against the ideas of the French Revolution, but this did not happen. Pius VI condemned the French Revolution and the suppression of the Gallican Church that resulted from it. French troops commanded by Napoleon Bonaparte defeated the papal troops and occupied the Papal States in 1796. Pius was taken prisoner and transported to France. He died one year later in Valence. His reign of over two decades is the fourth-longest in papal history.',
+
+                // Unit 26 - Pope Pius VII
+                'Pius VII':
+                'Pope Pius VII (14 August 1742 - 20 August 1823), born Barnaba Niccolo Maria Luigi Chiaramonti, was head of the Catholic Church and ruler of the Papal States from 14 March 1800 to his death in 1823. On 7 March 1801, Pius VII issued the brief "Catholicae fidei" that approved the existence of the Society of Jesus in Russia and appointed its first superior general as Franciszek Kareu. This was the first step in the restoration of the order. On 31 July 1814, he signed the papal bull Sollicitudo omnium ecclesiarum which universally restored the Society of Jesus. He appointed Tadeusz Brzozowski as the Superior General of the order. Pius VII reached his 80th birthday and his health was visibly declining. On 6 July 1823, he fractured his hip in a fall in the papal apartments. Pius VII succumbed to his injury on 20 August at 5 a.m. He was briefly interred in the Vatican grottoes but was later buried in a monument in Saint Peter\'s Basilica after his funeral on 25 August.',
+
+                // Unit 27 - Pius XI
+                'Pius XI':
+                'Pope Pius XI (Italian: Pio XI), born Ambrogio Damiano Achille Ratti (Italian: [am\'bro:dgo da\'mja:no a\'kille \'ratti]; 31 May 1857 - 10 February 1939), was head of the Catholic Church from 6 February 1922 to his death in 1939. He was the first sovereign of Vatican City from its creation as an independent state on 11 February 1929. In 1928 he formed the Gregorian Consortium of universities in Rome administered by the Society of Jesus, fostering closer collaboration between their Gregorian University, Biblical Institute, and Oriental Institute. Pius XI also accepted the resignation of a cardinal from the cardinalate during his pontificate in 1927: the Jesuit Louis Billot. To denounce racism and anti-Semitism, Pius XI sought out the American Jesuit journalist John LaFarge and summoned him to Castel Gandolfo on 25 June 1938. Pius XI had been ill for some time when, he suffered two heart attacks within several hours. Pius XI died on 10 February 1939, at the age of 81.',
+
+                // Unit 27 - Pope Paul III
+                'Paul III':
+                'Pope Paul III (Latin: Paulus III; 29 February 1468 - 10 November 1549), born Alessandro Farnese, was head of the Catholic Church and ruler of the Papal States from 13 October 1534 to his death in 1549. He came to the papal throne in an era following the sack of Rome in 1527 and rife with uncertainties in the Catholic Church following the Protestant Reformation. He recognized new Catholic religious orders and societies such as the Jesuits, the Barnabites, and the Congregation of the Oratory. In 1540, the Church officially recognized the new society forming about Ignatius of Loyola, which became the Society of Jesus. In 1542, a second stage in the process of Counter-Reformation was marked by the institution, or reorganization, of the Congregation of the Holy Office of the Inquisition. Arguably the most significant artistic work produced during Paul\'s reign was the Last Judgement by Michelangelo in the Sistine Chapel of the Vatican Palace.',
+
+                // Unit 27 - Pope Julius III
+                'Julius III':
+                'Pope Julius III (Latin: Iulius III; 10 September 1487 - 23 March 1555), born Giovanni Maria Ciocchi del Monte, was head of the Catholic Church and ruler of the Papal States from 7 February 1550 to his death in 1555. After a career as a distinguished and effective diplomat, he was elected to the papacy as a compromise candidate after the death of Paul III. He was a friend of the Jesuits, to whom he granted a fresh confirmation in 1550; and through the papal bull, Dum sollicita of August 1552, he founded the Collegium Germanicum, and granted an annual income. During his pontificate, Catholicism was restored in England under Queen Mary in 1553. Julius sent Cardinal Reginald Pole as legate with powers that he could use at his discretion to help the restoration succeed. In February 1555, an envoy was dispatched from the English Parliament to Julius to inform him of the country\'s formal submission, but the pope died before the envoy reached Rome.',
+
+                // Unit 27 - Pope Francis I
+                'Francis I':
+                'Pope Francis (Latin: Franciscus; Italian: Francesco; Spanish: Francisco; born Jorge Mario Bergoglio, 17 December 1936) is the head of the Catholic Church and sovereign of the Vatican City State. Francis is the first Jesuit pope, the first from the Americas, the first from the Southern Hemisphere, and the first pope from outside Europe since the Syrian Gregory III, who reigned in the 8th century. He is also the first Pope since Gregory XVI (1831-1846) to have been a priest of a religious order. Born in Buenos Aires, Argentina, Bergoglio was ordained a Catholic priest in 1969, and from 1973 to 1979 was Argentina\'s provincial superior of the Society of Jesus (Jesuits). He became the archbishop of Buenos Aires in 1998 and was created a cardinal in 2001 by Pope John Paul II. Following the resignation of Pope Benedict XVI on 28 February 2013, a papal conclave elected Bergoglio as his successor on 13 March. He chose Francis as his papal name in honor of Saint Francis of Assisi.',
+
+                // Unit 27 - Pope Sixtus V
+                'Sixtus V':
+                'Pope Sixtus V or Xystus V (13 December 1521 - 27 August 1590), born Felice Piergentile, was head of the Catholic Church and ruler of the Papal States from 24 April 1585 to his death in 1590. As a youth, he joined the Franciscan order, where he displayed talents as a scholar and preacher, and enjoyed the patronage of Pius V, who made him a cardinal. As a cardinal, he was known as Cardinal Montalto. The terrible condition in which Pope Gregory XIII had left the ecclesiastical states called for prompt and stern measures. It was claimed that there were more heads on spikes across the Ponte Sant\'Angelo than melons for sale in the marketplace. And clergy and nuns were executed if they broke their vows of chastity. He regarded the Jesuits with disfavour and suspicion. He meditated radical changes to their constitution, but death prevented the execution of his purpose. Sixtus V died on 27 August 1590 from malarial fever. He was the last Pope to date to use the name Sixtus.',
+
+                // Unit 27 - Pope Clement XI
+                'Clement XI':
+                'Pope Clement XI (Latin: Clemens XI; 23 July 1649 - 19 March 1721), born Giovanni Francesco Albani, was head of the Catholic Church and ruler of the Papal States from 23 November 1700 to his death in 1721. Giovanni Francesco Albani was born in 1649 in Urbino to a distinguished family of Albanian and Italian origin. Pope Alexander VIII elevated him to the cardinalate in 1690 despite his protests. After the death of Pope Innocent XII in 1700, a conclave was convoked to elect a successor. Albani was regarded as a fine diplomat known for his skills as a peacemaker and so was unanimously elected pope on 23 November 1700. During his reign as a pope the famous Illyricum Sacrum was commissioned, written by the Jesuit Daniele Farlati and Dom Jacopo Coleti. Another important decision of Clement XI was in regard to the Chinese Rites controversy: the Jesuit missionaries were forbidden to take part in honors paid to Confucius or the ancestors of the Emperors of China',
+
+                //Unit 27 - Pope John Paul II
+                'John Paul II':
+                'Pope John Paul II (Latin: Ioannes Pauli II; Italian: Giovanni Paolo II; Polish: Jan Pawel II; born Karol Jozef Wojtyla; 18 May 1920 - 2 April 2005) was the head of the Catholic Church and sovereign of the Vatican City State from 1978 until his death in 2005. John Paul II significantly improved the Catholic Church\'s relations with Judaism, Islam, and the Eastern Orthodox Church. John Paul II was the second longest-serving pope in modern history after Pope Pius IX. Born in Poland, John Paul II was the first non-Italian pope since the 16th-century Pope Adrian VI. During his pontificate, Pope John Paul II made trips to 129 countries, travelling more than 1,100,000 kilometres (680,000 mi) while doing so. On 21 February 2001, Pope John Paul II created cardinal a Jesuit priest Avery Dulles, an internationally known author, lecturer, and theologian. On 4 July 2013, Pope Francis confirmed his approval of John Paul II\'s canonisation. He was canonised on 27 April 2014.',
+
+                //Unit 27 - Pope Benedict XVI
+                'Benedict XVI':
+                'Pope Benedict XVI (Latin: Benedictus XVI; Italian: Benedetto XVI; German: Benedikt XVI.; born Joseph Aloisius Ratzinger, 16 April 1927) is a retired prelate of the Catholic Church who served as head of the Church and sovereign of the Vatican City State from 2005 until his resignation in 2013. Benedict\'s election as pope occurred in the 2005 papal conclave that followed the death of Pope John Paul II. Benedict chose to be known by the title "pope emeritus" upon his resignation. Pope Benedict XVI celebrated his first canonizations on 23 October 2005 in St. Peter\'s Square when he canonized Alberto Hurtado SJ, Josef Bilczewski, Zygmunt Gorazdowski and others. On 11 February 2013, the Vatican confirmed that Benedict XVI would resign the papacy on 28 February 2013 at the age of 85 years, as a result of his advanced age, becoming the first pope to resign since Gregory XII in 1415. At the age of 85 years he was the fourth-oldest person to hold the office of pope.'
+            }
+        },
+        // Unit 24
+        {
+            'title': 'Jesuit Saints',
+
+            'guide': '<p>' +
+                     'Type the passages with the correct fingers as ' +
+                     'practiced in the previous units. For special ' +
+                     'symbols not covered in the previous units, it ' +
+                     'is fine to look at the keyboard and type.' +
+                     '</p>',
+
+            'subunits': {
+                // Unit 22 - St.Ignatius
+                'Ignatius Loyola':
+                'Ignatius of Loyola (born Inigo Lopez de Onaz y Loyola; Basque: Ignazio Loiolakoa; Spanish: Ignacio de Loyola; Latin: Ignatius de Loyola; c. 23 October 1491 - 31 July 1556), venerated as Saint Ignatius of Loyola, was a Spanish Basque Catholic priest and theologian, who co-founded the religious order called the Society of Jesus (Jesuits) and became its first Superior General at Paris in 1541. The Jesuit order served the Pope as missionaries, and they were bound by a fourth vow of special obedience to the sovereign pontiff in regard to the missions. They therefore emerged as an important force during the time of the Counter-Reformation. Ignatius is remembered as a talented spiritual director. He recorded his method in a celebrated treatise called the Spiritual Exercises, a simple set of meditations, prayers, and other mental exercises, first published in 1548. Ignatius was beatified in 1609, and then canonized, receiving the title of Saint on 12 March 1622. His feast day is celebrated on 31 July. He is the patron saint of the Basque provinces of Gipuzkoa and Biscay as well as the Society of Jesus, and was declared patron saint of all spiritual retreats by Pope Pius XI in 1922. Ignatius is also a foremost patron saint of soldiers.'
+                ,
+
+                // Unit 23 - Francis Xavier
+                'Francis Xavier':
+                'Francis Xavier (born Francisco de Jasso y Azpilicueta; Latin Franciscus Xaverius; Basque: Frantzisko Xabierkoa; Spanish: Francisco Javier; Portuguese: Francisco Xavier; April 7, 1506 - December 3, 1552), venerated as Saint Francis Xavier, was a Navarrese Catholic priest, missionary and saint who was the co-founder of the Society of Jesus. Born in Javier (Xavier in Old Spanish and in Navarro-Aragonese), Kingdom of Navarre (in present-day Spain), he was a companion of Ignatius of Loyola and one of the first seven Jesuits who took vows of poverty and chastity at Montmartre, Paris, in 1534. He led an extensive mission into Asia, mainly in the Portuguese Empire of the time and was influential in evangelization work, most notably in India. Although some sources claim that the Goa Inquisition was proposed by Francis Xavier, his letter to the king of Portugal, John III, asked for a special minister whose sole office would be to further Christianity in Goa. He also was the first Christian missionary to venture into Japan, Borneo, the Maluku Islands, and other areas. In those areas, struggling to learn the local languages and in the face of opposition, he had less success than he had enjoyed in India. Xavier was about to extend his missionary preaching to China when he died on Shangchuan Island. He was beatified by Pope Paul V on 25 October 1619 and canonized by Pope Gregory XV on 12 March 1622. In 1624 he was made co-patron of Navarre. Known as the "Apostle of the Indies" and "Apostle of Japan", he is considered to be one of the greatest missionaries since Paul the Apostle. In 1927, Pope Pius XI published the decree "Apostolicorum in Missionibus" naming Francis Xavier, along with Therese of Lisieux, co-patron of all foreign missions. He is now co-patron saint of Navarre with Fermin. The Day of Navarre in Navarre, Spain, marks the anniversary of Francis Xavier\'s death, on 3 December 1552.',
+
+                // Unit 24 - Peter Faber
+                'Peter Faber':
+                'Saint Peter Faber SJ (French: Pierre Lefevre or Favre, Latin: Petrus Faver) (13 April 1506 - 1 August 1546) was the first Jesuit priest and theologian, who was also a co-founder of the Society of Jesus, along with Ignatius of Loyola and Francis Xavier. Pope Francis announced his canonization on 17 December 2013. Faber was born in 1506 to a peasant family in the village of Villaret, in the Duchy of Savoy (now Saint-Jean-de-Sixt in the French Department of Haute-Savoie). As a boy, he was a shepherd in the high pastures of the French Alps. He had little education, but a remarkable memory; he could hear a sermon in the morning and then repeat it verbatim in the afternoon for his friends. Two of his uncles were Carthusian priors. At first, he was entrusted to the care of a priest at Thones and later to a school in the neighboring village of La Roche-sur-Foron. In 1525, Faber went to Paris to pursue his studies. He was admitted to the College Sainte-Barbe, the oldest school in the University of Paris, where he shared his lodgings with Francis Xavier. There Faber\'s spiritual views began to develop, influenced by a combination of popular devotion, Christian humanism, and late medieval scholasticism. Faber and Xavier became close friends and both received the degree of Master of Arts on the same day in 1530. At the university, Faber also met Ignatius of Loyola and became one of his associates. He tutored Loyola in the philosophy of Aristotle, while Loyola tutored Faber in spiritual matters. Faber wrote of Loyola\'s counsel: "He gave me an understanding of my conscience and of the temptations and scruples I have had for so long without either understanding them or seeing the way by which I would be able to get peace." Xavier, Faber, and Loyola all became roommates at the University of Paris and are all recognized by the Jesuits as founders of the Society of Jesus.',
+
+                // Unit 25 - Peter Canisius
+                'Peter Canisius':
+                'Peter Canisius SJ (Dutch: Pieter Kanis, 8 May 1521 - 21 December 1597) was a renowned Dutch Jesuit Catholic priest. He became known for his strong support for the Catholic faith during the Protestant Reformation in Germany, Austria, Bohemia, Moravia, Switzerland and the United Kingdom. The restoration of the Catholic Church in Germany after the Protestant Reformation is largely attributed to the work there of the Society of Jesus, which he led. He is venerated in the Catholic Church as a saint and as a Doctor of the Church. He was born in 1521 in Nijmegen in the Duchy of Guelders, which, until 1549, was part of the Habsburg Netherlands within the Holy Roman Empire and is now the Netherlands. His father was a wealthy burgermeister, Jacob Kanis. His mother, Aegidia van Houweningen, died shortly after Peter\'s birth. He was sent to study at the University of Cologne, where he earned a Master\'s degree in 1540, at the age of 19. While there, he met Peter Faber, one of the founders of the Society of Jesus. Through him, Canisius became the first Dutchman to join the newly founded Society of Jesus in 1543. In 1547 he attended several sessions of the Council of Trent. Canisius was an influential teacher and preacher, especially through his "German Catechism", a book which defined the basic principles of Catholicism in the German language and made them more accessible to readers in German-speaking countries. In 1591, at the age of 70, Canisius suffered a stroke which left him partially paralyzed, but he continued to preach and write with the aid of a secretary until his death in Fribourg.',
+
+                // Unit 26 - Peter Canisius
+                'Francis Borgia':
+                'Francis Borgia, 4th Duke of Gandia S.J. (Valencian: Francesc de Borja, Spanish: Francisco de Borja) (1510-1572), venerated as Saint Francis Borgia, was a great-grandson of Pope Alexander VI, a Grandee of Spain, a Spanish Jesuit, and third Superior General of the Society of Jesus. He was canonized on 20 June 1670 by Pope Clement X. In September 1529, he married a Portuguese noblewoman in Madrid, Leonor de Castro Mello y Meneses. They had eight children: Carlos in 1530, Isabel in 1532, Juan in 1533, Alvaro circa 1535, Juana also circa 1535, Fernando in 1537, Dorotea in 1538, and Alfonso in 1539. Charles V appointed him Marquess of Lombay, master of the hounds, and equerry to the empress. In 1543 upon the death of his father, the 3rd Duke, Francis became the 4th Duke of Gandia. By then 33 years old, he had retired to his native place and devoted himself to religious activities. His successes during the period 1565-1572 have caused historians to describe Francis as the greatest General after Saint Ignatius. He founded the Collegium Romanum, which was to become the Gregorian University, advised kings and popes, and closely supervised all the affairs of the rapidly expanding order. Francis Borgia died on 30 September 1572, in Rome. He was beatified in Madrid on 23 November 1624, by Pope Urban VIII. He was canonized nearly 35 years later on 20 June 1670, by Pope Clement X. His liturgical feast was inserted into the General Roman Calendar in 1688 for celebration on 10 October, the date then free from other celebrations that was closest to that of his death.',
+
+                // Unit 28 - John Francis Regis
+                'Francis Regis':
+                'Jean-Francois Regis, commonly known as Saint John Francis Regis and St. Regis, (born 31 January 1597 - 31 December 1640), was a French priest of the Society of Jesus, recognized as a saint by the Roman Catholic Church in 1737. Jean-Francois Regis was born 31 January 1597, in Fontcouverte, Aude, in the Languedoc region of southern France. His father, Jean Regis, had recently been ennobled as a result of service rendered during the Wars of the League. His mother, Marguerite de Cugunhan, was of a noble family. He was educated at the Jesuit College of Beziers. On 8 December 1616, in his nineteenth year, he entered the Jesuit novitiate at Toulouse and he took his vows two years later. After finishing his course in rhetoric at Cahors, Regis was sent to teach grammar at several colleges: Billom (1619-22), Puy-en-Velay (1625-27), and Auch (1627-28). While he was teaching, he also pursued his studies in philosophy at the scholasticate at Tournon. Noted for an intense love of preaching and teaching the Faith, as well as the desire to save souls, Regis began his study of theology at Toulouse in 1628. Less than two years later, in 1630, he was ordained a priest at 31. The following year, having completed his studies, Regis made his tertianship. Regis\'s labors reaped a harvest of conversions. However, his boldness - perceived as arrogance in some cases - led to a conflict with certain other priests, a period of tension with the local bishop, and even threats of violence from those whose vices he condemned. John Francis Regis was beatified by Pope Clement XI on 18 May 1716, and canonized by Pope Clement XII on 5 April 1737. John Francis Regis is the patron saint of lacemakers, medical social workers, and illegitimate children. In a 1997 letter to the Bishop of Viviers, Pope John Paul II commemorated the fourth centenary of St. John Francis Regis\' birth, honoring him as a "lofty figure of holiness" and an example for the Church in the modern world. Today, Regis\' name lives on across the world. There are lakes, mountains, hotels, apartment complexes, swimming pools, and streets with his namesake.',
+
+                // Unit 29 - Paulo Miki
+                'Paulo Miki':
+                'Paulo Miki (c. 1562 - 5 February 1597) was a Roman Catholic Japanese Jesuit seminarian, martyr and saint, one of the Twenty-six Martyrs of Japan. Paulo Miki was born into a wealthy Japanese family. He was educated by the Jesuits in Azuchi and Takatsuki. He joined the Society of Jesus and became a well known and successful preacher - gaining numerous converts to Catholicism. The ruler of Japan, Toyotomi Hideyoshi, began persecuting Catholics for fear of the Jesuits\' influence and intentions, and possibly that of European visitors. Miki was arrested and jailed with his fellow Catholics, who were later forced to march 966 kilometers (600 miles) from Kyoto to Nagasaki; all the while singing the Te Deum. On arriving in Nagasaki - which today has the largest Catholic population in Japan - Miki had his chest pierced with a lance while tied to a cross on 5 February 1597. He preached his last sermon from the cross, and it is maintained that he forgave his executioners, stating that he himself was Japanese. Crucified alongside him were Joan Soan (de Goto) and Santiago Kisai, also of the Society of Jesus; along with twenty-three other clergy and laity, all of whom were canonized by Pope Pius IX in 1862.',
+
+                // Unit 30 - Francis Jerome
+                'Francis Jerome':
+                'Francesco de Geronimo, also Francis Jerome (17 December 1642 - 11 May 1716) was an Italian Roman Catholic priest and a professed member of the Jesuits. He was an energetic pastor who dedicated himself to missions across Naples either in large locations or in rural areas where he was known for succinct and concise preaching that resonated with all people regardless of their social status. But from his love for the missions came a desire to be in the Far East for missions; he was pained when he was not allowed to join the Jesuit mission in Japan or India but continued to dedicate himself to preaching and teaching students. He is known to have written the "Diu vi Salvi Regina" which later was adopted as the national anthem of an independent Corsica in 1735. Francesco de Geronimo was born in Grottaglie on 17 December 1642 as the eldest of eleven children to Giovanni Leonardo di Geronimo and Gentilesca Gravina. He led a pious childhood and at age twelve held the position of a sacristan and catechist at a house of the Theatines near his home. The reception of his First Communion made him hunger ever more for the frequent reception of the Eucharist. In 1658 he entered the college at Taranto which was under the care of the Jesuits after his parents decided to send him there after noticing his talents. He received his ordination to the priesthood in Naples on 18 March 1666 from the Bishop of Pozzuoli Benito Sanchez de Herrera. He had to receive dimissorial letters from his archbishop (regarding studies) and a papal dispensation from Pope Alexander VII in order to be ordained under the age required. Not long after the Jesuit died, the Naples archdiocese petitioned the Congregation for Rites to begin the sainthood process; the Nola and Benevento dioceses made similar requests. On 2 May 1758 he was proclaimed to be Venerable after Pope Benedict XIV declared in a formal decree that the late Jesuit priest had practiced the theological and cardinal virtues in a heroic fashion. He would have been beatified soon afterwards but the storm surrounding the suppression of the order led to the suspension of the beatification process. Pope Pius VII approved two miracles attributed to him and beatified him on 2 May 1806 in Saint Peter\'s Basilica, while the confirmation of two more miracles saw Pope Gregory XVI canonize Francesco de Geronimo as a saint of the Roman Catholic Church on 26 May 1839.',
+
+                // Unit 31 - Peter Claver
+                'Peter Claver':
+                'Peter Claver, (Spanish: Pedro Claver y Corbero, Catalan: Pere Claver i Corbero) (26 June 1580 - 8 September 1654) was a Spanish Jesuit priest and missionary born in Verdu (Catalonia, Spain) who, due to his life and work, became the patron saint of slaves, the Republic of Colombia, and ministry to African Americans. During the 40 years of his ministry in the New Kingdom of Granada, it is estimated he personally baptized around 300,000 people (in groups of 10) and heard the confessions of over 5,000 slaves per year. He is also patron saint for seafarers. He is considered a heroic example of what should be the Christian praxis of love and of the exercise of human rights. The Congress of the Republic of Colombia declared September 9 as the Human Rights national Day in his honor. Claver was born in 1580 into a devoutly Catholic and prosperous farming family in the Catalan village of Verdu, Urgell, located in the Province of Lleida, about 54 miles (87 km) from Barcelona. He was born 70 years after King Ferdinand of Spain set the colonial slavery culture into motion by authorizing the purchase of 250 African slaves in Lisbon for his territories in New Spain. After he had completed his studies, Claver entered the Society of Jesus in Tarragona at the age of 20. When he had completed the novitiate, he was sent to study philosophy at Palma, Mallorca. While there, he came to know the porter of the college, St. Alphonsus Rodriguez, a laybrother known for his holiness and gift of prophecy. Rodriguez felt that he had been told by God that Claver was to spend his life in service in the colonies of New Spain, and he frequently urged the young student to accept that calling. In the last years of his life Peter was too ill to leave his room. He lingered for four years, largely forgotten and neglected, physically abused and starved by an ex-slave who had been hired by the Superior of the house to care for him. He never complained about his treatment, accepting it as a just punishment for his sins. He died on 8 September 1654. He was canonized in 1888 by Pope Leo XIII, along with the holy Jesuit porter, Alphonsus Rodriguez. In 1896 Pope Leo also declared Claver the patron of missionary work among all African peoples. His body is preserved and venerated in the church of the Jesuit residence, now renamed in his honor.',
+
+                // Unit 32 - Joseph Pignatelli
+                'Joseph Pignatelli':
+                'Joseph Mary Pignatelli (Spanish: Jose Maria Pignatelli) (1737-1811) was a Spanish priest who was the unofficial leader of the Jesuits in exile in Sardinia, after the suppression of the Society of Jesus. Supervising its restoration, he is considered second founder of the Society of Jesus. Pignatelli was born in Zaragoza, Spain, of Neapolitan descent and noble lineage. He did his early studies in the Jesuit College of Zaragoza, along with his brother, Nicolas. There he developed tuberculosis, which was to plague him his entire life. He entered the Society of Jesus at the age of 15 on 8 May 1753 in Tarragona, despite his family\'s opposition. When France took control of Corsica in 1770, the Jesuits were obliged to go to Genoa for shelter. The community, however, was dissolved upon the suppression of the entire Society by Pope Clement XIV in August 1773. A few years later, the newly elected Pope Pius VI granted permission for the surviving ex-Jesuits to reunite with the members of the Society of Jesus still functioning in the Russian empire. Pignatelli sought to go there, that he might join them, but for various reasons he was obliged to defer his departure. During this delay Pignatelli was permitted by Ferdinand, Duke of Parma (who had violently expelled them from his lands in 1768), to re-establish the Society in his duchy. In 1793, having obtained through empress Catherine II of Russia a few Jesuit fathers from Russia, along with some other Jesuits, the new establishment was made. On 6 July 1797, Pignatelli renewed his religious vows. In 1799 he was appointed master of novices for a new novitiate in Colorno, which had been authorized by the pope. During the exile of Pope Pius VII and the French occupation of the Papal States, the Society continued untouched, owing largely to the prudence of Pignatelli; he even managed to avoid any oaths of allegiance to Napoleon. He also secured the restoration of the Society in Sardinia in 1807. Pignatelli died in Rome, then under French occupation, on 15 November 1811, due to hemorrhaging resulting from his tuberculosis, which had begun the previous month. His remains rest today in a reliquary under the altar of the Chapel of the Passion in the Church of the Gesu in Rome. The cause for Pagnatelli\'s canonization was introduced under Pope Gregory XVI. He was beatified on 21 May 1933 by Pope Pius XI, and was canonized on 12 June 1954 by Pope Pius XII.',
+
+                //Claude La Colombiere
+                'Claude De La Colombiere':
+                'Claude La Colombiere, S.J., was a Jesuit priest and the confessor of St. Margaret Mary Alacoque, V.H.M. His feast day is the day of his death, 15 February. He was a missionary and ascetical writer. He was born in 1641 in the city of Saint-Symphorien-d\'Ozon, the third child of the notary Bertrand La Colombiere and of Margaret Coindat. He attended a Jesuit school in Lyon for his secondary studies. In 1658, at the age of seventeen, Colombiere entered the novitiate of the Society of Jesus at Avignon. After professing the Fourth Vow of the Society, he became the spiritual director of the nuns of the Monastery of the Visitation Sisters. In this way he came to know Sr. Margaret Mary Alacoque. Alacoque had suffered greatly from the disbelief of the other religious sisters of her monastery, having experienced a series of private revelations from Christ in which she felt she was being called to promote devotion to his Sacred Heart. After speaking with her a number of times and after much prayer, as a result, he was convinced of the validity of her visions and became both her supporter and a zealous apostle of the devotion. He died on 15 February 1682, as a result of a severe hemorrhage. Colombiere was beatified by Pope Pius XI on 16 June 1929, and canonized by Pope John Paul II on 31 May 1992. His relics are preserved in the Jesuit Church around the corner from the convent of the Visitation sisters at Paray-le-Monial.',
+
+                //John De Britto
+                'John Britto':
+                'John de Britto (also spelled Brito; Portuguese: Joao de Brito), also known as Arul Anandar, (born in Lisbon, Portugal on 1 March 1647 - died at Oriyur, Tamil Nadu, India on 4 February 1693) was a Portuguese Jesuit missionary and martyr, often called \'the Portuguese St Francis Xavier\' by Indian Catholics. He can be called John the Baptist of India. He joined the Jesuits in 1662, studying at the famous University of Coimbra. He travelled to the missions of Madurai, in Southern India, present-day Tamil Nadu, in 1673. He renamed himself Arul Anandar. The Madurai Mission was a bold attempt to establish an Indian Catholic Church that was relatively free of European cultural domination. As such, Britto learned the native languages, went about dressed in yellow cotton, and lived like a Sanyaasi, abstaining from every kind of animal food and from wine. St John de Britto tried to teach the Catholic faith in categories and concepts that would make sense to the people he taught. This method, proposed and practiced by Roberto de Nobili, met with remarkable success. Britto remained a strict vegan until the end of his life, rejecting meat, fish, eggs and alcohol, and living only on legumes, fruits and herbs. John de Britto\'s preaching led to the conversion of Thadiyathevan a Marava prince who had several wives. When Thadiyathevan was required to dismiss all his wives but one, a serious problem arose. One of the wives was a niece of the neighbouring king, the Sethupathi, the King of Ramnad (Ramanathapuram), who took up her quarrel and began a general persecution of Christians. Thence he was led to Oriyur, some 30 miles northward along the coast, where he was executed on 4 February 1693. Britto was beatified by Pope Pius IX on 21 August 1853. He was canonised by Pope Pius XII on 22 June 1947. St John de Britto\'s feast day is 4 February.',
+
+                //Edmund Campion
+                'Edmund Campion':
+                'Edmund Campion, S.J., (born 24 January 1540 - 1 December 1581), was an English Catholic Jesuit priest and martyr. While conducting an underground ministry in officially Anglican England, Campion was arrested by priest hunters. Convicted of high treason, he was hanged, drawn and quartered at Tyburn. Born in London on 24 January 1540, he received his early education at Christ\'s Hospital school. He studied at St John\'s College, Oxford, where he received his B.A. degree in 1560 and a master\'s degree in 1564. In the year of 1571, Campion left Ireland in secret and escaped to Douai in the Low Countries (now France) where he was reconciled to the Catholic Church. He was to teach rhetoric, which was granted him by the University of Douai on 21 January 1573. He received minor orders after this and was ordained sub-deacon. Campion then travelled to Rome on foot, alone and in the guise of a pilgrim, to join the Jesuits. In April 1573, in Rome, he became the first novice accepted into the Society of Jesus by Mercurianus. In 1580, the Jesuit mission to England began. The mission was strictly forbidden. Campion finally entered England in the guise of a jewel merchant and at once began to preach. He was captured by a spy named George Eliot and taken to London. He was tried on 20 November 1581 on a charge of having conspired, in Rome and Reims, to raise a sedition in the realm and dethrone the Queen. Campion and his fellow defendants were condemned guilty of treason. After spending his last days in prayer he was dragged with two fellow priests to Tyburn where the three were hanged on 1 December 1581. Campion was 41 years of age. Edmund Campion was beatified by Pope Leo XIII on 9 December 1886. Edmund Campion was canonised nearly eighty-four years later in 1970 by Pope Paul VI as one of the Forty Martyrs of England and Wales with a common feast day of 4 May.',
+
+                //Aloysius gonzaga
+                'Aloysius gonzaga':
+                'Aloysius de Gonzaga (Italian: Luigi Gonzaga; 9 March 1568 - 21 June 1591) was an Italian aristocrat who became a member of the Society of Jesus. While still a student at the Roman College, he died as a result of caring for the victims of a serious epidemic. He was beatified in 1605 and canonized in 1726. Gonzaga was born the eldest of seven children, at his family\'s castle in Castiglione delle Stiviere, between Brescia and Mantua in northern Italy in what was then part of the Duchy of Mantua, into the illustrious House of Gonzaga. In November 1585, Aloysius gave up all rights of inheritance, which was confirmed by the emperor. He went to Rome and, because of his noble birth, gained an audience with Pope Sixtus V. Following a brief stay at the Palazzo Aragona Gonzaga, the Roman home of his cousin, Cardinal Scipione Gonzaga, on 25 November 1585 he was accepted into the novitiate of the Society of Jesus in Rome. In 1591, a plague broke out in Rome. The Jesuits opened a hospital for the stricken, and Aloysius volunteered to work there. Aloysius began working with the sick, carrying the dying from the streets into a hospital founded by the Jesuits. he was allowed to care for the sick, but only at another hospital, called Our Lady of Consolation, where those with contagious diseases were not admitted. While there, Aloysius lifted a man out of his sickbed, tended to him, and brought him back to his bed. But the man was infected with the plague. Aloysius grew ill and was bedridden by 3 March 1591. He died just before midnight. As Fr. Tylenda tells the story, "When the two Jesuits came to his side, they noticed a change in his face and realized that their young Aloysius was dying. His eyes were fixed on the crucifix he held in his hands, and as he tried to pronounce the name of Jesus he died. In 1729, Pope Benedict XIII declared Aloysius de Gonzaga to be the patron saint of young students.',
+
+                //Stanislus Kostka
+                'Stanislaus Kostka':
+                'Stanislaw Kostka S.J. (28 October 1550 - 15 August 1568) was a Polish novice of the Society of Jesus. He is venerated in the Catholic Church as Saint Stanislaus Kostka. He was born at Rostkowo, Przasnysz County, Poland, on 28 October 1550, and died at Rome during the night of 14-15 August 1568. He entered the Society of Jesus in Rome on his 17th birthday (28 October 1567). His father was a senator of the Kingdom of Poland and Lord of Zakroczym; his mother was Malgorzata Kryska from Drobni). On 25 July 1564, they arrived at Vienna with their tutor to attend the Jesuit college that had been opened four years before. The thought of joining the Society of Jesus had already entered the mind of the saintly young man. Stanislaus quickly grasped the situation and formed the plan of applying to the general of the Society at Rome. The distance was five hundred leagues, which had to be made on foot, without equipment or guide or any other resources but the precarious charity that might be received on the road. The prospective dangers and humiliations of such a journey, however, did not alarm his courage. On the evening of the feast of Saint Lawrence (10 August), Stanislaus felt a mortal weakness, made worse by a high fever, and clearly saw that his last hour had come. He wrote a letter to the Blessed Virgin begging her to call him to the skies there to celebrate with her the glorious anniversary of her Assumption (15 August). His confidence in the Blessed Virgin, which had already brought him many favours, was this time again rewarded; on 15 August, towards 4:00 in the morning, while he prayed to God, to the saints, and to the Virgin Mary, he died. The Holy See ratified his beatification in 1605; he was canonized in 1726. St. Stanislaus is a popular saint of Poland, and many religious institutions have chosen him as the protector of their novitiates.'
             }
         }
     ],
@@ -1183,7 +1641,8 @@ var Units = {
         {
             'title': '47',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type 4 and the right one ' +
                      'to type 7.' +
                      '</p>',
@@ -1234,7 +1693,8 @@ var Units = {
         {
             'title': '38',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/middlefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left middle finger to type 3 and the right ' +
                      'one to type 8.' +
                      '</p>',
@@ -1281,7 +1741,8 @@ var Units = {
         {
             'title': '56',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/forefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left forefinger to type 5 and the right one ' +
                      'to type 6.' +
                      '</p>',
@@ -1328,7 +1789,8 @@ var Units = {
         {
             'title': '29',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/ringfingers.jpg"/>' +
+                     '<p>' +
                      'Use the left ring finger to type 2 and the right ' +
                      'one to type 9.' +
                      '</p>',
@@ -1373,7 +1835,8 @@ var Units = {
         {
             'title': '10',
 
-            'guide': '<p>' +
+            'guide': '<img src="img/littlefingers.jpg"/>' +
+                     '<p>' +
                      'Use the left little finger to type 1 and the right ' +
                      'one to type 0.' +
                      '</p>',

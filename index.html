@@ -2,7 +2,7 @@
 <!--
 The MIT License (MIT)
 
-Copyright (c) 2008-2019 Susam Pal
+Copyright (c) 2021 John Francis Mukulu
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -25,7 +25,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 -->
 <html>
 <head>
-<title>QuickQWERTY - Touch Typing Tutor</title>
+<title>Asante - Touch Typing Tutor</title>
 <meta charset="utf-8">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="css/base.css">
@@ -35,6 +35,10 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 <script src="js/settings.js"></script>
 <script src="js/tutor.js"></script>
 <script>
+// Send to https
+// if (location.protocol !== 'https:') {
+//     location.replace(`https:${location.href.substring(location.protocol.length)}`);
+// }
 // Canonicalize URL
 ;(function() {
     var webMode = /^https?:$/i.test(window.location.protocol)
@@ -68,11 +72,11 @@ window.onload = function()
 
 <!-- Header -->
 <div id="header">
-    <h1><a href="index.html">QuickQWERTY</a></h1>
+    <h1><a href="index.html">Asante Typing</a></h1>
     <h2 id="unitTitle"></h2>
     <div id="navigation">
+        <a href="/">Home</a>
         <a href="index.html">Tutor</a>
-        <a href="download.html">Download</a>
         <a href="LICENSE.html">License</a>
         <a href="README.html">About</a>
     </div>
@@ -87,10 +91,10 @@ window.onload = function()
         <div id="practicePanelWrapper">
         <div id="update" class="warning">
             <p>
-            A new version of QuickQWERTY is available. You are using
-            <strong>QuickQWERTY&nbsp;<span id="thisVersion"></span></strong>.
+            A new version of Asante Touch Typing is available. You are using
+            <strong>AsanteTouchTyping&nbsp;<span id="thisVersion"></span></strong>.
             The latest stable version of this application is
-            <strong>QuickQWERTY&nbsp;<span id="stableVersion"></span></strong>.
+            <strong>AsanteTouchTyping&nbsp;<span id="stableVersion"></span></strong>.
             </p><p>
             <a id="downloadUpdate" href="#">Download</a>
             <a id="ignoreUpdate" href="#">Hide this message</a>
@@ -106,7 +110,6 @@ window.onload = function()
                 <div id="subunitLinks">
                     <div class="stretch"></div>
                 </div> <!-- End subunitLinks -->
-
                 <div id="target"></div>
 
                 <div id="feedbackPane">
@@ -122,6 +125,9 @@ window.onload = function()
                             <div>
                                 <span id="progressPercent"></span>
                             </div>
+                            <div>
+                                <span id="subunitTextLength"></span>
+                            </div>
                         </div>
                         <div id="restartLink">
                             <a href="#restart" title="Start over">Restart</a>
@@ -129,8 +135,14 @@ window.onload = function()
                     </div>
                     <div id="resultPane">
                         <div id="speed"></div>
+                        <div id="timeSpent"></div>
                         <div id="error"></div>
                         <div id="smiley"></div>
+                    </div>
+                    <div>
+                        <span id="speedResults"></span>
+                        <br/>
+                        <span id="errorResults"></span>
                     </div>
                 </div> <!-- End feedbackPane -->
 
@@ -180,16 +192,15 @@ window.onload = function()
 <div id="footer">
     <div id="navigation">
         <a href="index.html">Tutor</a>
-        <a href="download.html">Download</a>
         <a href="releases.html">Release notes</a>
-        <a href="https://github.com/susam/quickqwerty">Source code</a>
+        <a href="https://github.com/mukulu/quickqwerty">Source code</a>
         <a href="LICENSE.html">License</a>
         <a href="README.html">About</a>
     </div> <!-- End navigation -->
     <div id="copyright">
         <p>
-        QuickQWERTY 1.0.1-dev<br>
-        &copy; 2008-2019 <a href="https://susam.in">Susam Pal</a>
+        AsanteTouchTyping 1.0.1-dev<br>
+        &copy; 2021 <a href="https://github.com/mukulu">John Francis Mukulu</a>
         </p>
         <p>
         This is free and open source software. You can use, copy,
